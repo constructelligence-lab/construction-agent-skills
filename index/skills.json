@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-07",
-  "count": 43,
+  "count": 46,
   "sections": 13,
   "skills": [
     {
@@ -192,6 +192,25 @@
       "example": "skills/daily-report-from-notes/examples/podium-pour-day.md",
       "has_scripts": false,
       "has_templates": true
+    },
+    {
+      "name": "defect-and-warranty-claim-response",
+      "title": "Defect and warranty claim response",
+      "summary": "A defect report or warranty claim has arrived after handover, and before anyone promises to fix it or refuses, you need to know whether it is a defect, whose it is, and what the contract and warranties say.",
+      "description": "Assess and respond to a defect report or warranty claim after handover \u2014 is it within the defects liability or warranty period, is it a defect or maintenance or misuse, who is responsible (contractor, subcontractor, supplier, designer), what evidence is needed \u2014 and draft a neutral reply and the instruction to the responsible subcontractor. Use when a contractor or developer receives a defect notice, snagging complaint, warranty claim, latent defect report or homeowner complaint about finished work.",
+      "section": "Quality, documents and closeout",
+      "tags": [
+        "defects",
+        "warranty",
+        "aftercare"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/defect-and-warranty-claim-response/SKILL.md",
+      "example": "skills/defect-and-warranty-claim-response/examples/leaking-bathroom-ceiling.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "delay-time-impact-narrative",
@@ -636,7 +655,7 @@
       "name": "schedule-narrative-for-owner",
       "title": "Schedule narrative for the owner",
       "summary": "The monthly schedule update is done and needs the narrative section: what moved, why, what you are doing about it, and what you need \u2014 without excuses and without jargon.",
-      "description": "Write the narrative for a monthly schedule or programme update to an owner or client \u2014 status against baseline, what moved and why, actions and recovery, recoverable delay versus a moved completion date, and dated asks \u2014 plainly and without excuses. Use when a project manager, planner or scheduler needs a schedule narrative, programme report, monthly progress report narrative, or has to explain a slip, float erosion or delay to an owner, client or lender.",
+      "description": "Write the narrative for a monthly schedule or programme update to an owner or client \u2014 status against baseline, what moved and why, actions and recovery, recoverable delay versus a moved completion date, and dated asks \u2014 plainly and without excuses. Use when a project manager, planner or scheduler needs a schedule narrative, programme report, monthly progress report narrative, or has to explain to an owner, client or lender why the job slipped, is behind schedule or running late, or why float eroded this month.",
       "section": "Scheduling and planning",
       "tags": [
         "schedule",
@@ -648,6 +667,25 @@
       "source": "construction-prompts/prompts/06-scheduling-and-planning/01-schedule-narrative-for-owner.md",
       "path": "skills/schedule-narrative-for-owner/SKILL.md",
       "example": "skills/schedule-narrative-for-owner/examples/school-month-seven.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "site-safety-inspection-report",
+      "title": "Site safety inspection report",
+      "summary": "Your site walk notes and photos need to become a report with ratings, actions, owners and dates, or the next inspection will find the same things.",
+      "description": "Turn a site safety walk, audit or inspection \u2014 notes, photos, checklist answers \u2014 into a safety inspection report with each observation's location, hazard, risk rating, required action, owner and close-out date, plus positives and trends against previous inspections. Use when a safety manager, site manager or supervisor asks for a safety inspection report, site safety audit, HSE walk report, safety observation log, or corrective action list after walking the site.",
+      "section": "Safety and compliance",
+      "tags": [
+        "safety",
+        "inspection",
+        "audit"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/site-safety-inspection-report/SKILL.md",
+      "example": "skills/site-safety-inspection-report/examples/frame-stage-walk.md",
       "has_scripts": false,
       "has_templates": false
     },
@@ -819,6 +857,25 @@
       "source": "original (construction-agent-skills)",
       "path": "skills/value-engineering-options/SKILL.md",
       "example": "skills/value-engineering-options/examples/office-over-budget.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "weekly-progress-report",
+      "title": "Weekly progress report",
+      "summary": "The client wants a weekly update that will be forwarded to their board: the week's progress, the problems and the decisions you need from them, in two pages, built from the records rather than from memory.",
+      "description": "Write a weekly (or fortnightly) construction progress report for a client, owner, lender or head office from the week's daily reports, photos, programme and logs \u2014 progress against plan, look-ahead, issues and risks, RFIs and submittals outstanding, safety, and decisions needed \u2014 in plain language with nothing invented. Use when a project manager or site manager asks for a weekly report, progress report, client update, owner's report, status report or project update email.",
+      "section": "Scheduling and planning",
+      "tags": [
+        "reporting",
+        "progress",
+        "client"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/weekly-progress-report/SKILL.md",
+      "example": "skills/weekly-progress-report/examples/library-week-23.md",
       "has_scripts": false,
       "has_templates": false
     }

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1236" width="1200" height="1236" role="img" aria-label="Map of the 43 skills across 13 sections">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1256" width="1200" height="1256" role="img" aria-label="Map of the 46 skills across 13 sections">
   <title>Skill map</title>
   <defs>
     <style>
@@ -10,8 +10,8 @@
       .blurb { font-size: 12px; fill: #6e7781; }
     </style>
   </defs>
-  <rect x="0" y="0" width="1200" height="1236" fill="#ffffff"/>
-  <text class="t" x="40" y="52" font-size="20" font-weight="700">Skill map: 43 skills across 13 sections</text>
+  <rect x="0" y="0" width="1200" height="1256" fill="#ffffff"/>
+  <text class="t" x="40" y="52" font-size="20" font-weight="700">Skill map: 46 skills across 13 sections</text>
   <text class="t" x="40" y="76" font-size="13" fill="#57606a">Each skill is a folder with a SKILL.md and a worked example. Install them all as a plugin, or copy the folders you want.</text>
   <line x1="40" y1="94" x2="1160" y2="94" stroke="#d8dee4"/>
   <g>
@@ -75,79 +75,82 @@
     <text class="t blurb" x="830" y="509">and never instead of one.</text>
   </g>
   <g>
-    <rect x="40" y="538" width="350" height="208" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="40" y="538" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
     <text class="t sec" x="60" y="566">Scheduling and planning</text>
-    <text class="t cnt" x="370" y="566" text-anchor="end">3 skills</text>
+    <text class="t cnt" x="370" y="566" text-anchor="end">4 skills</text>
     <text class="t m item" x="60" y="592">delay-time-impact-narrative</text>
     <text class="t m item" x="60" y="612">lookahead-constraint-sweep</text>
     <text class="t m item" x="60" y="632">schedule-narrative-for-owner</text>
-    <text class="t blurb" x="60" y="712">Narratives, look-aheads and time impact analysis</text>
-    <text class="t blurb" x="60" y="729">for delay claims.</text>
+    <text class="t m item" x="60" y="652">weekly-progress-report</text>
+    <text class="t blurb" x="60" y="732">Narratives, look-aheads and time impact analysis</text>
+    <text class="t blurb" x="60" y="749">for delay claims.</text>
   </g>
   <g>
-    <rect x="425" y="538" width="350" height="208" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="425" y="538" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
     <text class="t sec" x="445" y="566">Site and field operations</text>
     <text class="t cnt" x="755" y="566" text-anchor="end">4 skills</text>
     <text class="t m item" x="445" y="592">daily-report-from-notes</text>
     <text class="t m item" x="445" y="612">meeting-minutes-and-action-log</text>
     <text class="t m item" x="445" y="632">punch-list-from-photos</text>
     <text class="t m item" x="445" y="652">rfi-drafting</text>
-    <text class="t blurb" x="445" y="712">Turning field notes, photos and meetings into</text>
-    <text class="t blurb" x="445" y="729">records somebody can act on.</text>
+    <text class="t blurb" x="445" y="732">Turning field notes, photos and meetings into</text>
+    <text class="t blurb" x="445" y="749">records somebody can act on.</text>
   </g>
   <g>
-    <rect x="810" y="538" width="350" height="208" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="810" y="538" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
     <text class="t sec" x="830" y="566">Quality, documents and closeout</text>
-    <text class="t cnt" x="1140" y="566" text-anchor="end">5 skills</text>
+    <text class="t cnt" x="1140" y="566" text-anchor="end">6 skills</text>
     <text class="t m item" x="830" y="592">closeout-and-om-checklist</text>
-    <text class="t m item" x="830" y="612">drawing-revision-check</text>
-    <text class="t m item" x="830" y="632">inspection-and-test-plan</text>
-    <text class="t m item" x="830" y="652">spec-to-submittal-register</text>
-    <text class="t m item" x="830" y="672">submittal-review</text>
-    <text class="t blurb" x="830" y="712">Submittals, drawing control, inspection plans and</text>
-    <text class="t blurb" x="830" y="729">the handover file.</text>
+    <text class="t m item" x="830" y="612">defect-and-warranty-claim-response</text>
+    <text class="t m item" x="830" y="632">drawing-revision-check</text>
+    <text class="t m item" x="830" y="652">inspection-and-test-plan</text>
+    <text class="t m item" x="830" y="672">spec-to-submittal-register</text>
+    <text class="t m item" x="830" y="692">submittal-review</text>
+    <text class="t blurb" x="830" y="732">Submittals, drawing control, inspection plans and</text>
+    <text class="t blurb" x="830" y="749">the handover file.</text>
   </g>
   <g>
-    <rect x="40" y="758" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text class="t sec" x="60" y="786">Safety and compliance</text>
-    <text class="t cnt" x="370" y="786" text-anchor="end">3 skills</text>
-    <text class="t m item" x="60" y="812">jsha-from-task-description</text>
-    <text class="t m item" x="60" y="832">method-statement-draft</text>
-    <text class="t m item" x="60" y="852">toolbox-talk-from-near-miss</text>
-    <text class="t blurb" x="60" y="952">Task-specific safety documents and method</text>
-    <text class="t blurb" x="60" y="969">statements, written with a competent person.</text>
+    <rect x="40" y="778" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text class="t sec" x="60" y="806">Safety and compliance</text>
+    <text class="t cnt" x="370" y="806" text-anchor="end">4 skills</text>
+    <text class="t m item" x="60" y="832">jsha-from-task-description</text>
+    <text class="t m item" x="60" y="852">method-statement-draft</text>
+    <text class="t m item" x="60" y="872">site-safety-inspection-report</text>
+    <text class="t m item" x="60" y="892">toolbox-talk-from-near-miss</text>
+    <text class="t blurb" x="60" y="972">Task-specific safety documents and method</text>
+    <text class="t blurb" x="60" y="989">statements, written with a competent person.</text>
   </g>
   <g>
-    <rect x="425" y="758" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text class="t sec" x="445" y="786">Contracts and commercial</text>
-    <text class="t cnt" x="755" y="786" text-anchor="end">6 skills</text>
-    <text class="t m item" x="445" y="812">contract-risk-review</text>
-    <text class="t m item" x="445" y="832">cost-to-complete-forecast</text>
-    <text class="t m item" x="445" y="852">notice-letter-draft</text>
-    <text class="t m item" x="445" y="872">pay-application-check</text>
-    <text class="t m item" x="445" y="892">subcontract-scope-gap-check</text>
-    <text class="t m item" x="445" y="912">subcontractor-prequalification</text>
-    <text class="t blurb" x="445" y="952">Notices, contract reviews, payment, buyout and</text>
-    <text class="t blurb" x="445" y="969">cost forecasting, drafted for review.</text>
+    <rect x="425" y="778" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text class="t sec" x="445" y="806">Contracts and commercial</text>
+    <text class="t cnt" x="755" y="806" text-anchor="end">6 skills</text>
+    <text class="t m item" x="445" y="832">contract-risk-review</text>
+    <text class="t m item" x="445" y="852">cost-to-complete-forecast</text>
+    <text class="t m item" x="445" y="872">notice-letter-draft</text>
+    <text class="t m item" x="445" y="892">pay-application-check</text>
+    <text class="t m item" x="445" y="912">subcontract-scope-gap-check</text>
+    <text class="t m item" x="445" y="932">subcontractor-prequalification</text>
+    <text class="t blurb" x="445" y="972">Notices, contract reviews, payment, buyout and</text>
+    <text class="t blurb" x="445" y="989">cost forecasting, drafted for review.</text>
   </g>
   <g>
-    <rect x="810" y="758" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text class="t sec" x="830" y="786">Business development</text>
-    <text class="t cnt" x="1140" y="786" text-anchor="end">2 skills</text>
-    <text class="t m item" x="830" y="812">case-study-from-facts</text>
-    <text class="t m item" x="830" y="832">proposal-tailoring</text>
-    <text class="t blurb" x="830" y="952">Case studies, proposals and the writing that wins</text>
-    <text class="t blurb" x="830" y="969">the next job.</text>
+    <rect x="810" y="778" width="350" height="228" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text class="t sec" x="830" y="806">Business development</text>
+    <text class="t cnt" x="1140" y="806" text-anchor="end">2 skills</text>
+    <text class="t m item" x="830" y="832">case-study-from-facts</text>
+    <text class="t m item" x="830" y="852">proposal-tailoring</text>
+    <text class="t blurb" x="830" y="972">Case studies, proposals and the writing that wins</text>
+    <text class="t blurb" x="830" y="989">the next job.</text>
   </g>
   <g>
-    <rect x="40" y="998" width="350" height="148" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text class="t sec" x="60" y="1026">Automation and analysis</text>
-    <text class="t cnt" x="370" y="1026" text-anchor="end">2 skills</text>
-    <text class="t m item" x="60" y="1052">ifc-data-extraction-script</text>
-    <text class="t m item" x="60" y="1072">job-cost-analysis-in-python</text>
-    <text class="t blurb" x="60" y="1112">For the person who would rather script it than</text>
-    <text class="t blurb" x="60" y="1129">retype it.</text>
+    <rect x="40" y="1018" width="350" height="148" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text class="t sec" x="60" y="1046">Automation and analysis</text>
+    <text class="t cnt" x="370" y="1046" text-anchor="end">2 skills</text>
+    <text class="t m item" x="60" y="1072">ifc-data-extraction-script</text>
+    <text class="t m item" x="60" y="1092">job-cost-analysis-in-python</text>
+    <text class="t blurb" x="60" y="1132">For the person who would rather script it than</text>
+    <text class="t blurb" x="60" y="1149">retype it.</text>
   </g>
-  <text class="t" x="40" y="1196" font-size="12" fill="#6e7781">constructelligence-lab / construction-agent-skills · CC BY 4.0</text>
-  <text class="t" x="40" y="1216" font-size="12" fill="#6e7781">constructelligence.co</text>
+  <text class="t" x="40" y="1216" font-size="12" fill="#6e7781">constructelligence-lab / construction-agent-skills · CC BY 4.0</text>
+  <text class="t" x="40" y="1236" font-size="12" fill="#6e7781">constructelligence.co</text>
 </svg>

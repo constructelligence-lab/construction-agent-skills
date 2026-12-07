@@ -23,8 +23,8 @@ Install only some: add `--only rfi-drafting,daily-report-from-notes,punch-list-f
 is always included.
 
 The plugin adds these slash commands: `/construction` (find a skill), `/rfi`, `/daily-report`,
-`/punch-list`, `/minutes`, `/bid-decision`, `/estimate-check`, `/pay-app`, `/notice`, `/jsa`, `/submittal`
-and `/render`. Each starts the matching skill with whatever you type after it.
+`/punch-list`, `/minutes`, `/bid-decision`, `/estimate-check`, `/pay-app`, `/notice`, `/jsa`, `/submittal`,
+`/render` and `/weekly-report`. Each starts the matching skill with whatever you type after it.
 
 ## Claude apps (claude.ai, desktop and mobile)
 

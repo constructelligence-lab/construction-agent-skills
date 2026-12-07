@@ -1,6 +1,6 @@
 {
   "name": "construction",
-  "description": "43 construction skills for Claude Code: bids, estimates, takeoffs, RFIs, submittals, daily reports, punch lists, schedules and delays, safety and method statements, contracts, payment, cost reports, renders, BIM/IFC and closeout. Includes slash commands and a skill finder.",
+  "description": "46 construction skills for Claude Code: bids, estimates, takeoffs, RFIs, submittals, daily reports, punch lists, schedules and delays, safety and method statements, contracts, payment, cost reports, renders, BIM/IFC, closeout, defects and warranty. Includes slash commands and a skill finder.",
   "version": "2.0.0",
   "author": {
     "name": "Constructelligence",

@@ -2,16 +2,17 @@
 
 ## 2.0.0 — 2026-12-07
 
-The skills are now written for agents rather than generated from prompts, and there are 15 more of them.
+The skills are now written for agents rather than generated from prompts, and there are 18 more of them. There is also a searchable website.
 
-**New skills (15)**
+**New skills (18)**
 
 - *Start here:* `construction-skill-finder` — describe the task, and it picks and starts the right skill.
 - *Quality, documents and closeout (new section):* `submittal-review`, `spec-to-submittal-register`,
-  `drawing-revision-check`, `inspection-and-test-plan`, `closeout-and-om-checklist`.
+  `drawing-revision-check`, `inspection-and-test-plan`, `closeout-and-om-checklist`,
+  `defect-and-warranty-claim-response`.
 - *Site:* `punch-list-from-photos`, `meeting-minutes-and-action-log`.
-- *Scheduling:* `delay-time-impact-narrative`.
-- *Safety:* `method-statement-draft`.
+- *Scheduling:* `delay-time-impact-narrative`, `weekly-progress-report`.
+- *Safety:* `method-statement-draft`, `site-safety-inspection-report`.
 - *Estimating:* `value-engineering-options`.
 - *Commercial:* `pay-application-check` (with a script), `subcontract-scope-gap-check`,
   `subcontractor-prequalification`, `cost-to-complete-forecast`.
@@ -20,7 +21,7 @@ The skills are now written for agents rather than generated from prompts, and th
 
 - Hand-written descriptions with the words people actually use, so agents pick the right skill. On the
   lexical trigger check, the share of test queries that rank the expected skill first went from 88%
-  (old descriptions, 28 skills) to 99% (new descriptions, 43 skills).
+  (old descriptions, 28 skills) to 100% (new descriptions, 46 skills, 92 queries).
 - Inputs are plain questions instead of `{{placeholders}}`, and the agent asks only for what is missing.
 - Instructions are steps for the agent, not a prompt to paste.
 - Every skill has a synthetic worked example showing the shape of a good answer.
@@ -38,18 +39,28 @@ The skills are now written for agents rather than generated from prompts, and th
 
 **Easier to use**
 
-- 12 slash commands in the Claude Code plugin: `/construction`, `/rfi`, `/daily-report`, `/punch-list`,
-  `/minutes`, `/bid-decision`, `/estimate-check`, `/pay-app`, `/notice`, `/jsa`, `/submittal`, `/render`.
+- 13 slash commands in the Claude Code plugin: `/construction`, `/rfi`, `/daily-report`, `/punch-list`,
+  `/minutes`, `/bid-decision`, `/estimate-check`, `/pay-app`, `/notice`, `/jsa`, `/submittal`, `/render`,
+  `/weekly-report`.
 - One-line installer for Claude Code, Codex, any folder, or an `AGENTS.md` index for Cursor, Gemini CLI and
   Copilot. Install guide for every tool in `docs/install.md`.
 - One zip per skill on each GitHub release, for the Claude apps.
+
+**Website and search**
+
+- A static website built from the skills by `scripts/build_site.py` and deployed to GitHub Pages: one
+  page per skill with the full worked example, a page per section, client-side search, install guide.
+- Search metadata on every page: canonical URLs, Open Graph and Twitter cards, and JSON-LD
+  (TechArticle, BreadcrumbList, CollectionPage, FAQPage, WebSite with SearchAction).
+- `sitemap.xml`, `robots.txt`, and `llms.txt` / `llms-full.txt` so AI assistants can read the library.
+- Social preview image generated from the index (`scripts/make_social_preview.py`).
 
 **Quality checks in CI**
 
 - Validator: hand-written descriptions, plain-English inputs, a worked example per skill, no broken links,
   scripts that compile, finder table in sync.
-- Trigger check (`scripts/check_triggers.py`) against 86 queries in `evals/triggers.jsonl`.
-- Bundled scripts run on their sample files; installer and zip build tested.
+- Trigger check (`scripts/check_triggers.py`) against 92 queries and 4 off-topic negatives in `evals/triggers.jsonl`.
+- Bundled scripts run on their sample files; installer, zip and website builds tested.
 - Fixed: the README index had drifted from the files, which had been failing CI since 1 December.
 
 ## 1.0.0 — 2026-09-24

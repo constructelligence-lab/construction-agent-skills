@@ -1,6 +1,6 @@
 ---
 name: schedule-narrative-for-owner
-description: Write the narrative for a monthly schedule or programme update to an owner or client — status against baseline, what moved and why, actions and recovery, recoverable delay versus a moved completion date, and dated asks — plainly and without excuses. Use when a project manager, planner or scheduler needs a schedule narrative, programme report, monthly progress report narrative, or has to explain a slip, float erosion or delay to an owner, client or lender.
+description: Write the narrative for a monthly schedule or programme update to an owner or client — status against baseline, what moved and why, actions and recovery, recoverable delay versus a moved completion date, and dated asks — plainly and without excuses. Use when a project manager, planner or scheduler needs a schedule narrative, programme report, monthly progress report narrative, or has to explain to an owner, client or lender why the job slipped, is behind schedule or running late, or why float eroded this month.
 license: CC BY 4.0
 section: Scheduling and planning
 tags: schedule, reporting, communication

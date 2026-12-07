@@ -84,6 +84,12 @@
 {"query": "script a monthly variance report from the Sage job cost report", "expected": "job-cost-analysis-in-python"}
 {"query": "what construction skills do you have?", "expected": "construction-skill-finder"}
 {"query": "which skill should I use for my construction project?", "expected": "construction-skill-finder"}
+{"query": "write the weekly progress report for the client from this week's dailies", "expected": "weekly-progress-report"}
+{"query": "draft the Friday project update email to the owner's rep", "expected": "weekly-progress-report"}
+{"query": "turn my site safety walk notes into an inspection report with actions", "expected": "site-safety-inspection-report"}
+{"query": "HSE audit report from this morning's walk-round", "expected": "site-safety-inspection-report"}
+{"query": "resident says the bathroom ceiling is leaking 7 months after handover, how do we respond?", "expected": "defect-and-warranty-claim-response"}
+{"query": "we got a warranty claim for a defect after practical completion", "expected": "defect-and-warranty-claim-response"}
 {"query": "write me a poem about autumn", "expected": null}
 {"query": "fix this React useEffect bug", "expected": null}
 {"query": "what's a good recipe for lasagne?", "expected": null}

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: If you use or adapt this work, please cite it as below.
 type: software
 title: "Construction agent skills"
-abstract: "43 installable agent skills for construction, from bid go/no-go to closeout, each with plain-English inputs, steps, a synthetic worked example and guardrails. Claude Code plugin, plain SKILL.md, CC BY 4.0."
+abstract: "46 installable agent skills for construction, from bid go/no-go to closeout, each with plain-English inputs, steps, a synthetic worked example and guardrails. Claude Code plugin, plain SKILL.md, CC BY 4.0."
 authors:
   - name: Constructelligence
     website: https://constructelligence.co

@@ -32,5 +32,10 @@ jobs:
           scripts/install.sh dir /tmp/skills-test > /dev/null
           test -f /tmp/skills-test/rfi-drafting/SKILL.md
           python3 scripts/package_zips.py --out /tmp/dist > /dev/null
+      - name: Website builds
+        run: |
+          python3 scripts/build_site.py --out /tmp/site > /dev/null
+          test -f /tmp/site/skills/rfi-drafting/index.html
+          test -f /tmp/site/sitemap.xml
       - name: Fail if generated files were not committed
         run: git diff --exit-code

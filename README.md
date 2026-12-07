@@ -1,11 +1,13 @@
 <h1 align="center">Construction agent skills</h1>
 
-<p align="center"><strong>43 skills that make Claude Code, Codex, Cursor and other AI agents useful on real construction work</strong></p>
+<p align="center"><strong>46 skills that make Claude Code, Codex, Cursor and other AI agents useful on real construction work</strong></p>
+
+<p align="center"><a href="https://constructelligence-lab.github.io/construction-agent-skills/"><strong>Browse and search the skills →</strong></a> · <a href="docs/install.md">Install guide</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">Bids · estimates · takeoffs · RFIs · submittals · daily reports · punch lists · schedules and delays · safety · contracts · payment · cost reports · renders · BIM · closeout</p>
 
 <!-- begin:badge -->
-![skills](https://img.shields.io/badge/skills-43-1f6feb) ![sections](https://img.shields.io/badge/sections-13-2ea043) ![licence](https://img.shields.io/badge/licence-CC%20BY%204.0-2ea043) ![validated](https://img.shields.io/badge/index-validated%20in%20CI-6e7781)
+![skills](https://img.shields.io/badge/skills-46-1f6feb) ![sections](https://img.shields.io/badge/sections-13-2ea043) ![licence](https://img.shields.io/badge/licence-CC%20BY%204.0-2ea043) ![validated](https://img.shields.io/badge/index-validated%20in%20CI-6e7781)
 <!-- end:badge -->
 
 <p align="center"><img src="docs/demo-rfi.svg" alt="Illustrative session: the agent loads the rfi-drafting skill, asks one question, and drafts RFI-047 with a proposed answer and the impact if late" width="100%"></p>
@@ -16,7 +18,7 @@ a worked example, and the ones that involve arithmetic come with a script that c
 
 <p align="center"><strong>If this saves you an afternoon, a ⭐ helps other people in construction find it.</strong></p>
 
-## Quick start
+## Quick start: install construction skills for Claude Code, Codex or Cursor
 
 **Claude Code** — skills, slash commands and updates in one step:
 
@@ -53,9 +55,9 @@ You do not need to name a skill. Describe the job, and the agent picks the right
 | "Not sure — what can you help with on my project?" | `construction-skill-finder` |
 
 Or use a slash command in Claude Code: `/construction`, `/rfi`, `/daily-report`, `/punch-list`, `/minutes`,
-`/bid-decision`, `/estimate-check`, `/pay-app`, `/notice`, `/jsa`, `/submittal`, `/render`.
+`/bid-decision`, `/estimate-check`, `/pay-app`, `/notice`, `/jsa`, `/submittal`, `/render`, `/weekly-report`.
 
-## Why these skills work
+## Why these construction AI skills work
 
 - **They ask before they write.** Inputs are plain questions, and the agent asks only for what you have
   not already given it.
@@ -71,12 +73,12 @@ Or use a slash command in Claude Code: `/construction`, `/rfi`, `/daily-report`,
 
 <p align="center"><img src="docs/how-skills-work.svg" alt="How a skill is selected and used" width="100%"></p>
 
-## What is in it
+## All construction agent skills, by section
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-    <img src="assets/skills-light.svg" alt="43 agent skills across 13 sections" width="100%">
+    <img src="assets/skills-light.svg" alt="46 agent skills across 13 sections" width="100%">
   </picture>
 </p>
 
@@ -150,6 +152,7 @@ Or use a slash command in Claude Code: `/construction`, `/rfi`, `/daily-report`,
 | [**Schedule narrative for the owner**](skills/schedule-narrative-for-owner/SKILL.md)<br>`schedule-narrative-for-owner` | The monthly schedule update is done and needs the narrative section: what moved, why, what you are doing about it, and what you need — without excuses and without jargon. | `schedule` `reporting` `communication` |
 | [**Three-week lookahead constraint sweep**](skills/lookahead-constraint-sweep/SKILL.md)<br>`lookahead-constraint-sweep` | You are building the next three-week lookahead and want to remove constraints before they stop work, rather than reporting them after the fact. | `lookahead` `field` `planning` |
 | [**Delay and time impact narrative**](skills/delay-time-impact-narrative/SKILL.md)<br>`delay-time-impact-narrative` | A delay event has hit the programme and you need the time impact analysis written up as an extension of time submission a reviewer can follow and test. | `delay` `eot` `claims` |
+| [**Weekly progress report**](skills/weekly-progress-report/SKILL.md)<br>`weekly-progress-report` | The client wants a weekly update that will be forwarded to their board: the week's progress, the problems and the decisions you need from them, in two pages, built from the records rather than from memory. | `reporting` `progress` `client` |
 
 ### Site and field operations
 
@@ -169,6 +172,7 @@ Or use a slash command in Claude Code: `/construction`, `/rfi`, `/daily-report`,
 | Skill | Use it when | Tags |
 | --- | --- | --- |
 | [**Closeout and O&M checklist**](skills/closeout-and-om-checklist/SKILL.md)<br>`closeout-and-om-checklist` | Handover is approaching and you need every closeout deliverable — O&M manuals, as-builts, warranties, certificates, training — listed with an owner and a status. | `closeout` `handover` `documents` |
+| [**Defect and warranty claim response**](skills/defect-and-warranty-claim-response/SKILL.md)<br>`defect-and-warranty-claim-response` | A defect report or warranty claim has arrived after handover, and before anyone promises to fix it or refuses, you need to know whether it is a defect, whose it is, and what the contract and warranties say. | `defects` `warranty` `aftercare` |
 | [**Drawing revision and title block check**](skills/drawing-revision-check/SKILL.md)<br>`drawing-revision-check` | A new drawing issue has arrived and you need to reconcile it against the register, catch superseded sheets and query revisions that are not explained. | `drawings` `revisions` `document-control` |
 | [**Inspection and test plan**](skills/inspection-and-test-plan/SKILL.md)<br>`inspection-and-test-plan` | You need an inspection and test plan that puts the specification's inspections and tests in build order, with hold and witness points and the records each produces. | `quality` `itp` `inspection` |
 | [**Specification to submittal register**](skills/spec-to-submittal-register/SKILL.md)<br>`spec-to-submittal-register` | You need the submittal register built from the specification, with every required submittal and the date it must go in to protect the programme. | `submittals` `specification` `procurement` |
@@ -183,6 +187,7 @@ Or use a slash command in Claude Code: `/construction`, `/rfi`, `/daily-report`,
 | [**Job safety analysis from a task description**](skills/jsha-from-task-description/SKILL.md)<br>`jsha-from-task-description` | You are preparing a task-specific safety analysis and want a structured first draft to edit with the crew, rather than starting from a template that says nothing about this job. | `safety` `jsha` `field` |
 | [**Toolbox talk from a real near miss**](skills/toolbox-talk-from-near-miss/SKILL.md)<br>`toolbox-talk-from-near-miss` | Something nearly went wrong on this site and you want a five-minute talk that lands with the crew, rather than a generic briefing they have heard ten times. | `safety` `training` `briefing` |
 | [**Method statement draft**](skills/method-statement-draft/SKILL.md)<br>`method-statement-draft` | You need a method statement for a specific activity that describes how this crew will do this job, not a generic template with the job name changed. | `method-statement` `rams` `planning` |
+| [**Site safety inspection report**](skills/site-safety-inspection-report/SKILL.md)<br>`site-safety-inspection-report` | Your site walk notes and photos need to become a report with ratings, actions, owners and dates, or the next inspection will find the same things. | `safety` `inspection` `audit` |
 
 ### Contracts and commercial
 
@@ -217,7 +222,33 @@ Or use a slash command in Claude Code: `/construction`, `/rfi`, `/daily-report`,
 
 <!-- end:index -->
 
-## Anatomy of a skill
+## FAQ
+
+### What are construction agent skills?
+
+Folders of instructions that teach an AI agent such as Claude Code, Codex or Cursor how to do a specific construction task: what to ask for, the steps, what a good answer looks like and what it must never do. Each one has a worked example, and some include templates and scripts.
+
+### Can AI write an RFI, a daily report or a punch list?
+
+Yes, as a draft for a person to review. The rfi-drafting, daily-report-from-notes and punch-list-from-photos skills turn notes and photos into documents in the usual formats, and mark anything unclear for confirmation instead of inventing it.
+
+### Which AI tools do the skills work with?
+
+Claude Code (as a plugin with slash commands), the Claude apps (as uploaded skills), OpenAI Codex, and any agent that reads AGENTS.md, including Cursor, Gemini CLI and GitHub Copilot. The files are plain Markdown, so they also work as knowledge files in ChatGPT and Gemini.
+
+### Will the AI make up rates, code requirements or clause numbers?
+
+The skills are written to stop that. They leave rates, loads, code requirements, clause numbers and dates as marked blanks for you to fill, and the arithmetic in estimates and pay applications is checked by scripts rather than by the model.
+
+### Are the skills free to use commercially?
+
+Yes. They are released under CC BY 4.0: adapt them to your trades, regions and contract forms and use them commercially, with credit to Constructelligence.
+
+### Is it safe to paste project information into an AI tool?
+
+Use a business tier whose terms exclude your data from training, and follow your company's rules on what may be shared. Never paste contracts under negotiation, bid pricing, personal data or anything under an NDA. Every skill ends with guardrails for its own subject.
+
+## Anatomy of a skill (SKILL.md format)
 
 <p align="center"><img src="docs/skill-anatomy.svg" alt="Anatomy of a SKILL.md" width="100%"></p>
 
@@ -256,10 +287,14 @@ python3 scripts/make_graphics.py    # diagrams, read from the index
 python3 scripts/validate.py         # structure, plain-English inputs, examples, links, scripts
 python3 scripts/check_triggers.py   # descriptions carry the words people use
 python3 scripts/package_zips.py     # one zip per skill, for upload
+python3 scripts/build_site.py       # the website: a page per skill, sitemap, llms.txt
+python3 scripts/make_social_preview.py  # the 1280x640 social card, from the index
 ```
 
 CI runs all of these on every push, runs each bundled script on its sample file, tests the installer, and
-fails if a generated file was not committed. Pushing a `v*` tag builds the zips and publishes a release.
+fails if a generated file was not committed. Every push to main rebuilds the
+[website](https://constructelligence-lab.github.io/construction-agent-skills/), and pushing a `v*` tag
+builds the zips and publishes a release.
 See the [changelog](CHANGELOG.md).
 
 ## Ground rules
