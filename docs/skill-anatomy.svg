@@ -26,15 +26,15 @@
 
   <text class="t m code dim" x="64" y="182">---</text>
   <text class="t m code" x="64" y="206"><tspan class="key">name:</tspan> bid-go-no-go</text>
-  <text class="t m code" x="64" y="230"><tspan class="key">description:</tspan> Bid qualification for construction</text>
-  <text class="t m code" x="64" y="250">  work, covering bidding, risk ...</text>
+  <text class="t m code" x="64" y="230"><tspan class="key">description:</tspan> Decide whether to bid a job...</text>
+  <text class="t m code" x="64" y="250">  Use when an ITT or RFP arrives ...</text>
   <text class="t m code" x="64" y="274"><tspan class="key">license:</tspan> CC BY 4.0</text>
   <text class="t m code" x="64" y="298"><tspan class="key">section:</tspan> Preconstruction</text>
   <text class="t m code dim" x="64" y="322">---</text>
 
   <text class="t m h" x="64" y="356"># Bid qualification: go or no-go</text>
   <text class="t m h" x="64" y="386">## Inputs to collect</text>
-  <text class="t m code dim" x="64" y="408">- {{annual_revenue}} - {{backlog_months}}</text>
+  <text class="t m code dim" x="64" y="408">- The job — what, how big, due when?</text>
   <text class="t m h" x="64" y="438">## Instructions</text>
   <text class="t m code dim" x="64" y="460">the procedure, in order</text>
   <text class="t m h" x="64" y="490">## What good output looks like</text>
@@ -52,7 +52,7 @@
   <line x1="600" y1="398" x2="668" y2="288" stroke="#8c959f"/>
   <rect x="668" y="238" width="492" height="104" rx="8" fill="#ffffff" stroke="#d0d7de"/>
   <text class="t ct" x="690" y="266">2. Inputs to collect</text>
-  <text class="t cb" x="690" y="290">The variables the agent must ask for. This is what stops a</text>
+  <text class="t cb" x="690" y="290">Plain questions the agent asks for. This is what stops a</text>
   <text class="t cb" x="690" y="308">model inventing a project size, a rate or a clause reference</text>
   <text class="t cb" x="690" y="326">to fill a gap in your brief.</text>
 

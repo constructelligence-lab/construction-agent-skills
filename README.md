@@ -1,50 +1,94 @@
 <h1 align="center">Construction agent skills</h1>
 
-<p align="center"><strong>28 installable skills for Claude Code, Claude apps and any agent that reads a SKILL.md</strong></p>
+<p align="center"><strong>43 skills that make Claude Code, Codex, Cursor and other AI agents useful on real construction work</strong></p>
 
-<p align="center">Estimating · architecture · visualisation · engineering · scheduling · site operations · safety · commercial · business development</p>
+<p align="center">Bids · estimates · takeoffs · RFIs · submittals · daily reports · punch lists · schedules and delays · safety · contracts · payment · cost reports · renders · BIM · closeout</p>
 
 <!-- begin:badge -->
-![skills](https://img.shields.io/badge/skills-28-1f6feb) ![sections](https://img.shields.io/badge/sections-11-2ea043) ![licence](https://img.shields.io/badge/licence-CC%20BY%204.0-2ea043) ![validated](https://img.shields.io/badge/index-validated%20in%20CI-6e7781)
+![skills](https://img.shields.io/badge/skills-43-1f6feb) ![sections](https://img.shields.io/badge/sections-13-2ea043) ![licence](https://img.shields.io/badge/licence-CC%20BY%204.0-2ea043) ![validated](https://img.shields.io/badge/index-validated%20in%20CI-6e7781)
 <!-- end:badge -->
 
-<p align="center"><img src="docs/how-skills-work.svg" alt="How a skill is selected and used" width="100%"></p>
+<p align="center"><img src="docs/demo-rfi.svg" alt="Illustrative session: the agent loads the rfi-drafting skill, asks one question, and drafts RFI-047 with a proposed answer and the impact if late" width="100%"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-    <img src="assets/skills-light.svg" alt="28 agent skills across 11 sections, with estimating and takeoff and architecture and design the largest" width="100%">
-  </picture>
-</p>
+Each skill tells the agent what to ask you for, the steps to follow, what a good answer looks like, and
+what it must never do (invent a rate, a code requirement, a clause number or a load). Every one comes with
+a worked example, and the ones that involve arithmetic come with a script that checks it.
 
-## Install
+<p align="center"><strong>If this saves you an afternoon, a ⭐ helps other people in construction find it.</strong></p>
 
-**Claude Code — as a plugin** (recommended: updates come with a pull):
+## Quick start
+
+**Claude Code** — skills, slash commands and updates in one step:
 
 ```text
 /plugin marketplace add constructelligence-lab/construction-agent-skills
 /plugin install construction@construction-skills
 ```
 
-**Claude Code — as plain skills**, if you would rather keep them in your own folder:
+**Any agent, one line** (Claude Code, Codex, or an `AGENTS.md` index for Cursor, Gemini CLI and Copilot):
 
 ```bash
-git clone https://github.com/constructelligence-lab/construction-agent-skills.git
-mkdir -p ~/.claude/skills
-cp -r construction-agent-skills/skills/* ~/.claude/skills/
+curl -fsSL https://raw.githubusercontent.com/constructelligence-lab/construction-agent-skills/main/scripts/install.sh | bash -s -- claude
+#                                                                                         or: codex | claude-project | agents-md | dir PATH
 ```
 
-Copy only the skills you want — each folder is independent, and nothing here needs a build step or a
-dependency. For a project-scoped install, copy the same folders into `.claude/skills/` inside the
-repository you are working in.
+**Claude apps:** download a skill's zip from the [latest release](https://github.com/constructelligence-lab/construction-agent-skills/releases/latest)
+and upload it. ChatGPT, Gemini and others: see [docs/install.md](docs/install.md).
 
-**Claude apps and other agents.** Zip the `skills/` folder and upload it wherever your tool accepts
-skills, or point your agent at the `SKILL.md` files directly — the format is plain Markdown with
-front-matter, so nothing here is tied to one vendor.
+### Then just ask
+
+You do not need to name a skill. Describe the job, and the agent picks the right one:
+
+| You type | Skill that runs |
+| --- | --- |
+| "The slab level doesn't match the drawings, draft an RFI" | `rfi-drafting` |
+| "Write today's daily report from my voice notes" | `daily-report-from-notes` |
+| "Make a snag list from my walk-round photos" | `punch-list-from-photos` |
+| "We got an ITT for a 6M school — should we bid it?" | `bid-go-no-go` |
+| "Sanity check my estimate before Friday" + a CSV | `unit-rate-sanity-check` (runs a script) |
+| "Check the drylining sub's pay app before we certify" | `pay-application-check` (runs a script) |
+| "Level these three drylining bids against the scope" | `subcontract-scope-gap-check` |
+| "Review this shop drawing submittal against the spec" | `submittal-review` |
+| "We need to give notice of delay under clause 2.17" | `notice-letter-draft` |
+| "Not sure — what can you help with on my project?" | `construction-skill-finder` |
+
+Or use a slash command in Claude Code: `/construction`, `/rfi`, `/daily-report`, `/punch-list`, `/minutes`,
+`/bid-decision`, `/estimate-check`, `/pay-app`, `/notice`, `/jsa`, `/submittal`, `/render`.
+
+## Why these skills work
+
+- **They ask before they write.** Inputs are plain questions, and the agent asks only for what you have
+  not already given it.
+- **They do not invent the numbers that matter.** Rates, loads, code requirements, clause numbers and dates
+  are left as marked blanks for you to fill, never guessed.
+- **They show you a good answer.** Every skill has a synthetic worked example, so you know what to expect,
+  and so does the agent.
+- **They check the arithmetic with code.** Estimates, pay applications and bid scoring run through
+  standard-library Python scripts with sample files, not mental maths.
+- **They know their limits.** Every skill ends with guardrails: who signs it off, and what never gets pasted in.
+- **They are tested.** CI checks every skill's structure, links, examples and scripts, and runs
+  [86 trigger queries](evals/) to make sure the descriptions carry the words people actually use.
+
+<p align="center"><img src="docs/how-skills-work.svg" alt="How a skill is selected and used" width="100%"></p>
 
 ## What is in it
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+    <img src="assets/skills-light.svg" alt="43 agent skills across 13 sections" width="100%">
+  </picture>
+</p>
+
 <!-- begin:index -->
+### Start here
+
+*Not sure which skill you need? Describe the task and this one picks it.*
+
+| Skill | Use it when | Tags |
+| --- | --- | --- |
+| [**Construction skill finder**](skills/construction-skill-finder/SKILL.md)<br>`construction-skill-finder` | You have a construction task and do not know which skill fits, or you want to see what is available. | `index` `router` `help` |
+
 ### Preconstruction
 
 *Qualifying work, framing the programme, finding risk before you price it.*
@@ -57,15 +101,15 @@ front-matter, so nothing here is tied to one vendor.
 
 ### Estimating and takeoff
 
-*Sanity checks, pricing narratives and takeoff review.*
+*Sanity checks, pricing narratives, takeoff review and value engineering.*
 
 | Skill | Use it when | Tags |
 | --- | --- | --- |
 | [**Unit rate sanity check**](skills/unit-rate-sanity-check/SKILL.md)<br>`unit-rate-sanity-check` | An estimate is nearly finished and you want a second pair of eyes on whether the rates and quantities hang together — before the bid goes in, not after. | `estimating` `pricing` `review` |
 | [**Takeoff review checklist**](skills/takeoff-review-checklist/SKILL.md)<br>`takeoff-review-checklist` | A takeoff has been produced — by a person, by software, or by one of the tools in our [open source construction tools](https://github.com/constructelligence-lab/open-source-construction-tools) list — and it needs a review that is actually systematic. | `takeoff` `quantities` `quality` |
-| [Awesome construction takeoff and estimating AI](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai) | 44 verified open source projects for takeoff, estimating and bills of quantities, each with an honest caveat. |
 | [**Change order pricing narrative**](skills/change-order-pricing-narrative/SKILL.md)<br>`change-order-pricing-narrative` | The numbers are agreed internally and now need to be presented so they are hard to argue with — typically for a priced change that a client or a subcontractor will scrutinise. | `change-orders` `commercial` `pricing` |
 | [**Productivity assumption stress test**](skills/productivity-assumption-stress-test/SKILL.md)<br>`productivity-assumption-stress-test` | An estimate depends on production rates you have assumed rather than measured, and you want to know how much of the margin is riding on them. | `productivity` `labour` `risk` |
+| [**Value engineering options**](skills/value-engineering-options/SKILL.md)<br>`value-engineering-options` | The estimate is over budget and you need savings options that cut cost without quietly cutting value, each with its downside and who must agree. | `value-engineering` `cost` `design` |
 
 ### Architecture and design
 
@@ -99,39 +143,59 @@ front-matter, so nothing here is tied to one vendor.
 
 ### Scheduling and planning
 
-*Narratives, look-aheads and the records a delay claim is built from.*
+*Narratives, look-aheads and time impact analysis for delay claims.*
 
 | Skill | Use it when | Tags |
 | --- | --- | --- |
 | [**Schedule narrative for the owner**](skills/schedule-narrative-for-owner/SKILL.md)<br>`schedule-narrative-for-owner` | The monthly schedule update is done and needs the narrative section: what moved, why, what you are doing about it, and what you need — without excuses and without jargon. | `schedule` `reporting` `communication` |
 | [**Three-week lookahead constraint sweep**](skills/lookahead-constraint-sweep/SKILL.md)<br>`lookahead-constraint-sweep` | You are building the next three-week lookahead and want to remove constraints before they stop work, rather than reporting them after the fact. | `lookahead` `field` `planning` |
+| [**Delay and time impact narrative**](skills/delay-time-impact-narrative/SKILL.md)<br>`delay-time-impact-narrative` | A delay event has hit the programme and you need the time impact analysis written up as an extension of time submission a reviewer can follow and test. | `delay` `eot` `claims` |
 
 ### Site and field operations
 
-*Turning field notes into records somebody can act on.*
+*Turning field notes, photos and meetings into records somebody can act on.*
 
 | Skill | Use it when | Tags |
 | --- | --- | --- |
 | [**Daily report from messy field notes**](skills/daily-report-from-notes/SKILL.md)<br>`daily-report-from-notes` | The day's notes are a mix of texts, voice-note reminders and scribbles, and the report needs to be written before you go home — with the facts intact and nothing invented. | `field` `records` `daily-report` |
 | [**RFI drafting that gets answered**](skills/rfi-drafting/SKILL.md)<br>`rfi-drafting` | Something on site does not match the drawings and you need an RFI that is clear enough to be answered first time, with the schedule impact stated. | `rfi` `documents` `coordination` |
+| [**Meeting minutes and action log**](skills/meeting-minutes-and-action-log/SKILL.md)<br>`meeting-minutes-and-action-log` | A meeting is over and you need minutes with decisions, actions, owners and dates, and a running action log that carries open items forward. | `meetings` `minutes` `actions` |
+| [**Punch list from site photos and notes**](skills/punch-list-from-photos/SKILL.md)<br>`punch-list-from-photos` | You have walked an area with a phone and a notepad and need a punch list each subcontractor can act on without phoning you to ask what you meant. | `punch-list` `quality` `handover` |
+
+### Quality, documents and closeout
+
+*Submittals, drawing control, inspection plans and the handover file.*
+
+| Skill | Use it when | Tags |
+| --- | --- | --- |
+| [**Closeout and O&M checklist**](skills/closeout-and-om-checklist/SKILL.md)<br>`closeout-and-om-checklist` | Handover is approaching and you need every closeout deliverable — O&M manuals, as-builts, warranties, certificates, training — listed with an owner and a status. | `closeout` `handover` `documents` |
+| [**Drawing revision and title block check**](skills/drawing-revision-check/SKILL.md)<br>`drawing-revision-check` | A new drawing issue has arrived and you need to reconcile it against the register, catch superseded sheets and query revisions that are not explained. | `drawings` `revisions` `document-control` |
+| [**Inspection and test plan**](skills/inspection-and-test-plan/SKILL.md)<br>`inspection-and-test-plan` | You need an inspection and test plan that puts the specification's inspections and tests in build order, with hold and witness points and the records each produces. | `quality` `itp` `inspection` |
+| [**Specification to submittal register**](skills/spec-to-submittal-register/SKILL.md)<br>`spec-to-submittal-register` | You need the submittal register built from the specification, with every required submittal and the date it must go in to protect the programme. | `submittals` `specification` `procurement` |
+| [**Submittal review**](skills/submittal-review/SKILL.md)<br>`submittal-review` | A submittal has arrived and you need it checked against the specification and drawings, with every deviation found and review comments ready to send. | `submittals` `specification` `quality` |
 
 ### Safety and compliance
 
-*Task-specific safety documents, written with a competent person.*
+*Task-specific safety documents and method statements, written with a competent person.*
 
 | Skill | Use it when | Tags |
 | --- | --- | --- |
 | [**Job safety analysis from a task description**](skills/jsha-from-task-description/SKILL.md)<br>`jsha-from-task-description` | You are preparing a task-specific safety analysis and want a structured first draft to edit with the crew, rather than starting from a template that says nothing about this job. | `safety` `jsha` `field` |
 | [**Toolbox talk from a real near miss**](skills/toolbox-talk-from-near-miss/SKILL.md)<br>`toolbox-talk-from-near-miss` | Something nearly went wrong on this site and you want a five-minute talk that lands with the crew, rather than a generic briefing they have heard ten times. | `safety` `training` `briefing` |
+| [**Method statement draft**](skills/method-statement-draft/SKILL.md)<br>`method-statement-draft` | You need a method statement for a specific activity that describes how this crew will do this job, not a generic template with the job name changed. | `method-statement` `rams` `planning` |
 
 ### Contracts and commercial
 
-*Notices, risk reviews and payment narratives, drafted for review.*
+*Notices, contract reviews, payment, buyout and cost forecasting, drafted for review.*
 
 | Skill | Use it when | Tags |
 | --- | --- | --- |
 | [**Contract risk review preparation**](skills/contract-risk-review/SKILL.md)<br>`contract-risk-review` | A contract or subcontract is on your desk and you want the risk topics organised before it goes to your lawyer, so the expensive hours are spent on judgement rather than on reading out loud. | `contracts` `risk` `commercial` |
-| [**Notice letter draft**](skills/notice-letter-draft/SKILL.md)<br>`notice-letter-draft` | An event has occurred and the contract requires written notice. | `notices` `claims` `correspondence` |
+| [**Notice letter draft**](skills/notice-letter-draft/SKILL.md)<br>`notice-letter-draft` | An event has occurred and the contract requires written notice under a specific clause, within a time limit. | `notices` `claims` `correspondence` |
+| [**Cost-to-complete forecast**](skills/cost-to-complete-forecast/SKILL.md)<br>`cost-to-complete-forecast` | It is month end and you need the cost-to-complete forecast, the estimate at completion and the margin, with the movement since last month explained. | `cost-report` `forecast` `commercial` |
+| [**Pay application check**](skills/pay-application-check/SKILL.md)<br>`pay-application-check` | A payment application has landed — your subcontractor's, or your own before it goes to the client — and it needs checking before anyone signs it. | `payment` `commercial` `review` |
+| [**Subcontract scope gap check and bid levelling**](skills/subcontract-scope-gap-check/SKILL.md)<br>`subcontract-scope-gap-check` | You have subcontractor quotes that look nothing alike and need them levelled against the scope, with gaps between packages and clarification questions. | `procurement` `scope` `buyout` |
+| [**Subcontractor prequalification**](skills/subcontractor-prequalification/SKILL.md)<br>`subcontractor-prequalification` | You need to check whether a subcontractor can handle a package before they are invited to bid or awarded the work. | `procurement` `prequalification` `risk` |
 
 ### Business development
 
@@ -157,35 +221,46 @@ front-matter, so nothing here is tied to one vendor.
 
 <p align="center"><img src="docs/skill-anatomy.svg" alt="Anatomy of a SKILL.md" width="100%"></p>
 
-Every skill has the same five parts, so you can edit any of them without relearning the shape:
+```text
+skills/rfi-drafting/
+├── SKILL.md                  name, description, inputs, steps, good output, follow-ups, guardrails
+├── examples/                 a synthetic worked example: what the user said, and a good answer
+├── templates/                forms and CSV layouts the output fills (some skills)
+├── references/               checklists and rules of thumb the agent reads when it needs them (some skills)
+└── scripts/                  standard-library Python for the arithmetic (some skills)
+```
 
 | Part | Why it is there |
 | --- | --- |
-| `name` and `description` in the front-matter | The `description` is the only text loaded before a skill matches, so it carries the trigger words. If it is vague, the skill is never used |
-| **Inputs to collect** | The variables the agent must ask for, which is what stops it inventing a project size, a rate or a clause reference |
-| **Instructions** | The procedure and the output format, in order |
+| `name` and `description` | The description is the only text an agent sees before choosing a skill, so it carries the trigger words. A vague description means the skill never runs |
+| **Inputs to collect** | Plain questions. This is what stops the agent inventing a project size, a rate or a clause reference |
+| **Instructions** | The steps, in order, including which template or script to use |
 | **What good output looks like** | How to tell a useful answer from a fluent one |
-| **Follow-ups** and **Guardrails** | How to sharpen the answer, what never gets pasted in, and which professional signs it off |
+| **Worked example** | A synthetic input and a good answer, so the shape is clear |
+| **Follow-ups** and **Guardrails** | How to sharpen the answer, what never gets pasted in, and who signs it off |
 
 ## Coverage
 
 <p align="center"><img src="docs/skill-map.svg" alt="Map of all skills by section" width="100%"></p>
 
-## How this library was built
+## How it is built and tested
 
-The skills were generated from the
-[construction prompts library](https://github.com/constructelligence-lab/construction-prompts) and then
-given skill front-matter, input lists and guardrails. That keeps one source of truth for the instructions
-and makes it cheap to keep both libraries in step:
+The first 28 skills started life in the
+[construction prompts library](https://github.com/constructelligence-lab/construction-prompts). Since 2.0
+they are maintained here by hand, written for agents rather than for pasting into a chat. The prompt
+library stays the copy-and-paste version.
 
 ```bash
-python3 scripts/import_prompts.py --source ../construction-prompts/prompts   # regenerate skills
-python3 scripts/build_index.py                                              # rebuild the index and badge
-python3 scripts/validate.py                                                 # check them
+python3 scripts/build_index.py      # index, README tables, finder table, badge
+python3 scripts/make_graphics.py    # diagrams, read from the index
+python3 scripts/validate.py         # structure, plain-English inputs, examples, links, scripts
+python3 scripts/check_triggers.py   # descriptions carry the words people use
+python3 scripts/package_zips.py     # one zip per skill, for upload
 ```
 
-CI runs the build and the validator on every push, and fails if the index in this README has drifted from
-the files — so the tables above cannot quietly go stale.
+CI runs all of these on every push, runs each bundled script on its sample file, tests the installer, and
+fails if a generated file was not committed. Pushing a `v*` tag builds the zips and publishes a release.
+See the [changelog](CHANGELOG.md).
 
 ## Ground rules
 
@@ -203,9 +278,11 @@ the files — so the tables above cannot quietly go stale.
 
 ## Contributing
 
-Add a folder under `skills/<name>/SKILL.md`, then run the build and the validator. A useful skill says
-where it came from — a real job, a real failure mode — and what it is bad at. Skills that only sound
-impressive do not belong here.
+The most useful contributions come from people who do the work:
+[request a skill](https://github.com/constructelligence-lab/construction-agent-skills/issues/new?template=skill_request.md),
+[report a skill that missed](https://github.com/constructelligence-lab/construction-agent-skills/issues/new?template=skill_feedback.md),
+or add the way you would phrase a request to [evals/triggers.jsonl](evals/triggers.jsonl).
+To add a skill, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 

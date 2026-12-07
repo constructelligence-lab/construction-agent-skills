@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 1000 542" width="1000" height="542" role="img" aria-labelledby="t d">
+<title id="t">Illustrative session: drafting an RFI with the rfi-drafting skill</title>
+<desc id="d">A user describes a stair landing level conflict; the agent loads the rfi-drafting skill, asks one question, and drafts RFI-047 with a proposed answer and the impact if late. Illustrative, based on the worked example in the skill.</desc>
+<style>
+ .l{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;opacity:0;animation:show 22s infinite}
+ @keyframes show{0%{opacity:0}2%{opacity:1}92%{opacity:1}96%{opacity:0}100%{opacity:0}}
+ @media (prefers-reduced-motion: reduce){.l{animation:none;opacity:1}}
+</style>
+<rect width="1000" height="542" rx="12" fill="#0d1117"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="500.0" y="27" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">construction-agent-skills · illustrative session</text>
+<text class="l" x="28" y="64" fill="#e6edf3" style="animation-delay:0.3s;animation-duration:22s">&gt; The stair 2 landing on A-301 is +2.175 but the steel detail on S-210 says +2.250.</text>
+<text class="l" x="28" y="88" fill="#e6edf3" style="animation-delay:1.2s;animation-duration:22s">  Slab levels match the drawings. Fabricator needs an answer by 11 March. Next RFI is 047.</text>
+<text class="l" x="28" y="112" fill="#c9d1d9" style="animation-delay:2.1s;animation-duration:22s"></text>
+<text class="l" x="28" y="136" fill="#7ee787" font-weight="700" style="animation-delay:2.2s;animation-duration:22s">● Skill(rfi-drafting)</text>
+<text class="l" x="28" y="160" fill="#8b949e" style="animation-delay:3.1s;animation-duration:22s">  ⎿  Loaded: inputs, steps, RFI form, register layout, follow-up timeline</text>
+<text class="l" x="28" y="184" fill="#c9d1d9" style="animation-delay:3.7s;animation-duration:22s"></text>
+<text class="l" x="28" y="208" fill="#c9d1d9" style="animation-delay:3.9s;animation-duration:22s">One question first: how thick is the landing finish? It sets the steel level.</text>
+<text class="l" x="28" y="232" fill="#c9d1d9" style="animation-delay:4.4s;animation-duration:22s"></text>
+<text class="l" x="28" y="256" fill="#e6edf3" style="animation-delay:4.6s;animation-duration:22s">&gt; 25 mm screed</text>
+<text class="l" x="28" y="280" fill="#c9d1d9" style="animation-delay:5.5s;animation-duration:22s"></text>
+<text class="l" x="28" y="304" fill="#ffa657" font-weight="700" style="animation-delay:5.6s;animation-duration:22s">RFI-047 — Stair 2 half landing level (ground to L1): A-301 vs S-210</text>
+<text class="l" x="28" y="328" fill="#c9d1d9" style="animation-delay:6.2s;animation-duration:22s">To: Architect (cc structural engineer)        Answer needed by: 11 March</text>
+<text class="l" x="28" y="352" fill="#c9d1d9" style="animation-delay:6.7s;animation-duration:22s">Question: Please confirm the correct half landing level for stair 2.</text>
+<text class="l" x="28" y="376" fill="#c9d1d9" style="animation-delay:7.3s;animation-duration:22s">Proposed: finished level +2.175 is correct; top of landing steel at +2.150</text>
+<text class="l" x="28" y="400" fill="#c9d1d9" style="animation-delay:7.8s;animation-duration:22s">          (a 100 mm drop from +2.250). Reply &quot;confirmed&quot;, or give the level.</text>
+<text class="l" x="28" y="424" fill="#c9d1d9" style="animation-delay:8.4s;animation-duration:22s">Impact if late: stair 2 misses the fabrication batch, about three weeks later.</text>
+<text class="l" x="28" y="448" fill="#c9d1d9" style="animation-delay:8.9s;animation-duration:22s"></text>
+<text class="l" x="28" y="472" fill="#7ee787" style="animation-delay:9.1s;animation-duration:22s">✓ Register row ready to paste   ✓ Not a notice: check the contract&#x27;s notice clause</text>
+<text x="28" y="526" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#6e7681">Illustrative: replayed from skills/rfi-drafting/examples, not a screen recording.</text>
+</svg>

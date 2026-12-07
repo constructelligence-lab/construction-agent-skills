@@ -1,53 +1,45 @@
 ---
 name: proposal-tailoring
-description: Tailoring a proposal to the client's actual concerns for construction and design work, covering proposals, bidding, bd. You have a standard proposal structure and a specific client, and you want the document to answer what *they* are worried about instead of repeating your company history. Use when the user asks for help with tailoring a proposal to the client's actual concerns, or is working on proposals, bidding, bd in a construction, engineering or design context. Produces a reviewable draft, never a final answer.
+description: Restructure a construction or design proposal, bid, tender response or RFP answer around the client's stated priorities and evaluation criteria — each concern answered with a specific action, evidence and a commitment — and say what standard material to cut. Use when a contractor, architect or consultant is writing or reviewing a proposal, quality submission, tender response, RFP or RFQ answer, method statement for a bid, or interview presentation for a specific client.
 license: CC BY 4.0
 section: Business development
 tags: proposals, bidding, bd
-updated: 2026-09-24
+updated: 2026-12-07
 source: construction-prompts/prompts/10-business-development/02-proposal-tailoring.md
 ---
 
 # Tailoring a proposal to the client's actual concerns
 
-You have a standard proposal structure and a specific client, and you want the document to answer
-what *they* are worried about instead of repeating your company history.
+You have a standard proposal structure and a specific client, and you want the document to answer what
+*they* are worried about instead of repeating your company history.
 
 ## Inputs to collect
 
-Ask the user for any of these you do not already have. Never invent project facts, dates,
-costs or clause references to fill a gap.
+Ask for anything below that the user has not already given, in one message, and work with partial
+answers where you can. Never invent experience, people or results.
 
-- `{{brief_summary}}`
-- `{{client_history}}`
-- `{{client_priorities}}`
-- `{{evaluation_criteria}}`
-- `{{our_approach}}`
-- `{{our_experience}}`
-- `{{project_type}}`
+- **The opportunity** — Project type and what is being bought.
+- **The client's priorities** — What they said they care about, in their words (brief, meetings, the ITT).
+- **The ITT or brief** — The questions, page or word limits, and the evaluation criteria with weightings
+  if published.
+- **Your experience** — Relevant projects and people, with evidence.
+- **Your approach** — How you propose to deliver this one.
+- **History** — Known concerns, previous work, or feedback from this client.
+- **Your standard proposal** — If the user has one, so you can say what to cut.
 
 ## Instructions
 
-```text
-You are a bid manager responding to an invitation for {{project_type}}.
-
-What the client said they care about: {{client_priorities}}
-What is in the ITT or brief: {{brief_summary}}
-Evaluation criteria if published: {{evaluation_criteria}}
-Our relevant experience: {{our_experience}}
-Our proposed approach: {{our_approach}}
-Known concerns or history with this client: {{client_history}}
-
-Structure the response so that the sections answering the client's stated priorities come
-first and are the longest. For each of the top four concerns:
-- the concern in the client's words
-- what we will do about it specifically
-- the evidence from our experience that shows we can
-- what we would want them to hold us to
-
-Then tell me which parts of our standard proposal should be cut because they do not
-answer this client's questions.
-```
+1. List the client's top four concerns, in their words, with the evidence for each (the brief, the
+   evaluation criteria, what they said).
+2. If evaluation criteria are published, map each one to a section and allocate the length in proportion to
+   its weighting. Answer the question that was asked, in the order it was asked.
+3. For each concern:
+   - the concern in the client's words;
+   - what you will do about it, specifically;
+   - the evidence from your experience that shows you can;
+   - what they can hold you to (a named person, a date, a measure).
+4. Say which parts of the standard proposal to cut because they do not answer this client's questions.
+5. Flag every claim without evidence, and every commitment the delivery team must confirm.
 
 ## What good output looks like
 
@@ -60,6 +52,11 @@ answer this client's questions.
 - "Rewrite the executive summary in the client's language, using their terms for their project."
 - "What are the three questions this client is most likely to ask at interview, and how should we answer them?"
 - "Draft the one-page cover letter that goes with the submission."
+
+## Worked example
+
+[examples/university-residences-bid.md](examples/university-residences-bid.md) — a quality submission for
+student residences.
 
 ## Guardrails
 

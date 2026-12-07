@@ -1,49 +1,42 @@
 ---
 name: code-and-accessibility-checklist
-description: Code and accessibility checklist for a design review for construction and design work, covering code, accessibility, compliance. You want a structured set of compliance questions to work through for a design, recognising that the model does not know your local code and must not be treated as knowing it. Use when the user asks for help with code and accessibility checklist for a design review, or is working on code, accessibility, compliance in a construction, engineering or design context. Produces a reviewable draft, never a final answer.
+description: Produce a building code and accessibility review agenda for a design — the topics and questions to check, who owns each, which need an early decision and where local amendments often differ — without stating what the code requires. Use when an architect or designer asks for a code review checklist, accessibility, ADA, Part M or fire code topics to check, a compliance agenda, or "what code issues should we look at?" for a project.
 license: CC BY 4.0
 section: Architecture and design
 tags: code, accessibility, compliance
-updated: 2026-09-24
-source: construction-prompts/prompts/03-architecture/03-code-and-accessibility-checklist.md
+updated: 2026-12-07
+source: construction-prompts/prompts/03-architecture-and-design/03-code-and-accessibility-checklist.md
 ---
 
 # Code and accessibility checklist for a design review
 
-You want a structured set of compliance questions to work through for a design, recognising that
-the model does not know your local code and must not be treated as knowing it.
+You want a structured set of compliance questions to work through for a design, recognising that the
+model does not know your local code and must not be treated as knowing it.
 
 ## Inputs to collect
 
-Ask the user for any of these you do not already have. Never invent project facts, dates,
-costs or clause references to fill a gap.
+Ask for anything below that the user has not already given, in one message, and work with partial
+answers where you can.
 
-- `{{access_strategy}}`
-- `{{design_features}}`
-- `{{jurisdiction}}`
-- `{{occupancy}}`
-- `{{project_type}}`
+- **The project** — What type of building, and where (country, state or region, city)?
+- **Occupancy** — What is it used for, by how many people, and are there sleeping, assembly or
+  care uses?
+- **Design features** — Height, storeys, atria, mezzanines, mixed uses, unusual structure or façade.
+- **Access** — How people arrive and move through it: entrances, parking, lifts, level changes.
 
 ## Instructions
 
-```text
-You are a code-literate architect preparing a compliance review agenda.
-
-Project: {{project_type}} in {{jurisdiction}}
-Occupancy and use: {{occupancy}}
-Key design features: {{design_features}}
-Site and access strategy: {{access_strategy}}
-
-List the regulatory and accessibility questions this design must answer, grouped by
-topic, with the item that typically catches teams out for each.
-
-Important: do not state what the code requires. I will check the requirements myself in
-the current adopted code and local amendments. Your job is to make sure I do not forget
-a topic, and to tell me where local amendments most often differ from the model code.
-
-Format: topic, question to answer, who owns it, and whether it typically needs an early
-decision to avoid redesign.
-```
+1. List the regulatory and accessibility topics this design must answer, grouped by topic: use and
+   occupancy, means of escape, fire separation and compartmentation, structure, accessibility (arrival,
+   entrances, circulation, facilities), energy, and anything specific to the use.
+2. For each topic give: the question to answer, who owns it (architect, fire engineer, structural
+   engineer, access consultant, client), the item that typically catches teams out, and whether it needs
+   an early decision to avoid redesign.
+3. Do not state what the code requires: no section numbers, dimensions or ratios. The user checks those
+   in the adopted code and local amendments.
+4. Say where local amendments or the authority having jurisdiction most often differ from the model code
+   for this kind of building, as topics to check rather than as facts.
+5. Put the early-decision items first.
 
 ## What good output looks like
 
@@ -56,6 +49,10 @@ decision to avoid redesign.
 - "Which of these items could change the massing or the site layout if answered late?"
 - "Turn this into an agenda for a 45-minute review meeting with the design team."
 - "What documentation would an authority having jurisdiction expect to see for each item?"
+
+## Worked example
+
+[examples/mixed-use-block.md](examples/mixed-use-block.md) — ground-floor retail with apartments above.
 
 ## Guardrails
 

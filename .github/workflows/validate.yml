@@ -13,9 +13,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Skills, index and README agree
+      - name: Skills, index, finder and README agree
         run: |
           python3 scripts/build_index.py
           python3 scripts/validate.py
-      - name: Fail if the generated index was not committed
+      - name: Descriptions carry the words people use (lexical trigger check)
+        run: python3 scripts/check_triggers.py
+      - name: Bundled scripts run on their sample files
+        run: |
+          set -e
+          python3 skills/unit-rate-sanity-check/scripts/check_rates.py skills/unit-rate-sanity-check/templates/estimate.csv > /dev/null
+          python3 skills/pay-application-check/scripts/check_pay_app.py skills/pay-application-check/templates/pay-app.csv --retention 5 > /dev/null
+          sed -n '/^```csv/,/^```$/p' skills/bid-go-no-go/templates/scorecard.md | sed '1d;$d' > /tmp/scorecard.csv
+          python3 skills/bid-go-no-go/scripts/score.py /tmp/scorecard.csv > /dev/null
+      - name: Installer and zips build
+        run: |
+          bash -n scripts/install.sh
+          scripts/install.sh dir /tmp/skills-test > /dev/null
+          test -f /tmp/skills-test/rfi-drafting/SKILL.md
+          python3 scripts/package_zips.py --out /tmp/dist > /dev/null
+      - name: Fail if generated files were not committed
         run: git diff --exit-code

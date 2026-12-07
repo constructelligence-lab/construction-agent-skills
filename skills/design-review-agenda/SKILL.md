@@ -1,49 +1,42 @@
 ---
 name: design-review-agenda
-description: Design review agenda that finds problems for construction and design work, covering coordination, meetings, design. You are running a design or coordination review and want an agenda that surfaces conflicts rather than walking through the drawings in order. Use when the user asks for help with design review agenda that finds problems, or is working on coordination, meetings, design in a construction, engineering or design context. Produces a reviewable draft, never a final answer.
+description: Build a 60-minute design or coordination review agenda that finds problems instead of reading the drawings back — interfaces first, each item with a question, an owner, the decision expected and the cost of leaving it open. Use when someone is chairing or preparing a design review, coordination meeting, design team meeting, stage review or gateway review and asks for an agenda or how to run it.
 license: CC BY 4.0
 section: Architecture and design
 tags: coordination, meetings, design
-updated: 2026-09-24
-source: construction-prompts/prompts/03-architecture/04-design-review-agenda.md
+updated: 2026-12-07
+source: construction-prompts/prompts/03-architecture-and-design/04-design-review-agenda.md
 ---
 
 # Design review agenda that finds problems
 
-You are running a design or coordination review and want an agenda that surfaces conflicts rather
-than walking through the drawings in order.
+You are running a design or coordination review and want an agenda that surfaces conflicts rather than
+walking through the drawings in order.
 
 ## Inputs to collect
 
-Ask the user for any of these you do not already have. Never invent project facts, dates,
-costs or clause references to fill a gap.
+Ask for anything below that the user has not already given, in one message, and work with partial
+answers where you can.
 
-- `{{attendees}}`
-- `{{decisions_needed}}`
-- `{{design_stage}}`
-- `{{open_items}}`
-- `{{project_type}}`
-- `{{risk_areas}}`
+- **The project** — What type of project?
+- **Who is coming** — Attendees and the disciplines they represent.
+- **Design stage** — Where the design is now, and the next milestone.
+- **Risk areas** — The parts of the design that carry the most risk.
+- **Open items** — Items carried over from the last review.
+- **Decisions needed** — What must be decided this week, and why.
 
 ## Instructions
 
-```text
-You are chairing a design review for a {{project_type}} project.
-
-Attendees and disciplines: {{attendees}}
-Current design stage: {{design_stage}}
-Areas of the design that carry the most risk: {{risk_areas}}
-Open items carried over: {{open_items}}
-Decisions needed this week: {{decisions_needed}}
-
-Build a 60-minute agenda that would actually find problems, not read the drawings back.
-For each item: the question to put to the room, the discipline that must answer, the
-decision or action expected, and the consequence of leaving it open.
-
-Put the coordination interfaces first, then the decisions with programme impact, then
-the rest. Include the five minutes at the start for anything that has gone wrong since
-the last review.
-```
+1. Build a 60-minute agenda in this order:
+   - five minutes on anything that has gone wrong since the last review;
+   - the coordination interfaces between disciplines;
+   - the decisions with programme impact;
+   - the rest.
+2. For each item give: the question to put to the room, the discipline that must answer, the decision or
+   action expected, the consequence of leaving it open, and a time allowance.
+3. Make sure the allowances add up to 60 minutes. If the list does not fit, say which items to move to a
+   smaller side meeting.
+4. End with the five minutes for confirming decisions, owners and dates.
 
 ## What good output looks like
 
@@ -56,6 +49,11 @@ the last review.
 - "Rewrite this as the pre-read to send out 24 hours before the meeting."
 - "Draft the minutes template that captures decisions, owners and dates from this agenda."
 - "Which three items should we resolve in a smaller side meeting instead of the main review?"
+
+## Worked example
+
+[examples/lab-building-stage-review.md](examples/lab-building-stage-review.md) — a stage review for a
+teaching laboratory.
 
 ## Guardrails
 

@@ -1,55 +1,46 @@
 ---
 name: constructability-risk-review
-description: Constructability risk review of a drawing set for construction and design work, covering preconstruction, drawings, risk. You are pricing or planning a job and want a structured list of buildability questions before the bid goes in. Use when the user asks for help with constructability risk review of a drawing set, or is working on preconstruction, drawings, risk in a construction, engineering or design context. Produces a reviewable draft, never a final answer.
+description: Review a design or drawing set the way an experienced superintendent would, and list the buildability problems ranked by how expensive they are to find late, each with the trade affected and the question that resolves it. Use when someone asks for a constructability review, buildability check, preconstruction risk review, "what will go wrong building this?", or wants questions for a first coordination meeting before pricing or planning a job.
 license: CC BY 4.0
 section: Preconstruction
 tags: preconstruction, drawings, risk
-updated: 2026-09-24
+updated: 2026-12-07
 source: construction-prompts/prompts/01-preconstruction/02-constructability-risk-review.md
 ---
 
 # Constructability risk review of a drawing set
 
-You are pricing or planning a job and want a structured list of buildability questions before the
-bid goes in. The model cannot see your drawings, so the value comes from describing the design
-decisions accurately and getting back the questions you have not asked.
+You are pricing or planning a job and want a structured list of buildability questions before the bid
+goes in. The output is an agenda for the first coordination meeting, worst problems first.
 
 ## Inputs to collect
 
-Ask the user for any of these you do not already have. Never invent project facts, dates,
-costs or clause references to fill a gap.
+Ask for anything below that the user has not already given, in one message, and work with partial
+answers where you can. Never invent dimensions, details or site facts: mark gaps `[confirm]`.
 
-- `{{access_notes}}`
-- `{{envelope_description}}`
-- `{{programme_summary}}`
-- `{{project_description}}`
-- `{{project_type}}`
-- `{{site_constraints}}`
-- `{{structure_description}}`
+- **The job** — What type of building or structure, and roughly how big?
+- **Structure** — Frame, floors, foundations: what is it made of and how is it supported?
+- **Envelope** — Cladding, roofing, glazing: what systems and how are they fixed back?
+- **Site** — Neighbours, access, ground conditions, utilities, anything that limits how you build.
+- **Programme** — Start, finish and any phasing or occupied areas.
+- **Logistics** — Crane position, deliveries, laydown, working hours.
+
+If the user shares drawings or a specification, read them first and ask only for what is missing.
 
 ## Instructions
 
-```text
-You are a superintendent with 20 years on {{project_type}} work, reviewing a design for
-the first time.
-
-Project: {{project_description}}
-Structure: {{structure_description}}
-Envelope: {{envelope_description}}
-Site constraints: {{site_constraints}}
-Programme: {{programme_summary}}
-Access and logistics: {{access_notes}}
-
-List the constructability problems you would raise in the first coordination meeting.
-For each one:
-- the issue, in one sentence
-- which trade or discipline it affects
-- the consequence if it is missed (cost, programme, safety, or quality)
-- the question that resolves it, addressed to the right party
-
-Order them by how expensive they are to fix after the fact, worst first. Finish with the
-three items you would want a shop-drawing or fabrication-level review to cover.
-```
+1. Work through the job in build order: enabling works, substructure, frame, envelope, services
+   first fix, finishes, commissioning. At each stage ask what a foreman or fabricator would
+   challenge.
+2. For each problem, record:
+   - the issue, in one sentence, with the drawing or detail reference if you have one;
+   - the trade or discipline it affects;
+   - the consequence if it is missed: cost, programme, safety or quality;
+   - the question that resolves it, addressed to the party who can answer it.
+3. Rank the list by how expensive the problem is to fix after the fact, worst first.
+4. Finish with the three items that need a shop-drawing or fabrication-level review.
+5. Do not pad the list with generic advice ("coordinate MEP"). If you only find six real problems,
+   list six, then say what information would let you find more.
 
 ## What good output looks like
 
@@ -62,6 +53,11 @@ three items you would want a shop-drawing or fabrication-level review to cover.
 - "Which of these would be cheapest to resolve now at concept stage, and which are unavoidable?"
 - "Rewrite the top five as RFIs in our format, with a reference to the drawing or detail needed."
 - "What should I have told you about this project that I have not?"
+
+## Worked example
+
+[examples/mid-rise-residential.md](examples/mid-rise-residential.md) — a five-storey timber-frame block
+over a concrete podium.
 
 ## Guardrails
 

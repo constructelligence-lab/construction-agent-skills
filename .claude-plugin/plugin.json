@@ -1,7 +1,7 @@
 {
   "name": "construction",
-  "description": "Construction skills for Claude Code: preconstruction, estimating, architecture, visualisation, engineering, scheduling, site operations, safety, commercial and business development.",
-  "version": "1.0.0",
+  "description": "43 construction skills for Claude Code: bids, estimates, takeoffs, RFIs, submittals, daily reports, punch lists, schedules and delays, safety and method statements, contracts, payment, cost reports, renders, BIM/IFC and closeout. Includes slash commands and a skill finder.",
+  "version": "2.0.0",
   "author": {
     "name": "Constructelligence",
     "url": "https://constructelligence.co"
@@ -9,12 +9,18 @@
   "homepage": "https://constructelligence.co",
   "license": "CC BY 4.0",
   "keywords": [
-    "construction",
     "aec",
-    "estimating",
     "bim",
-    "scheduling",
+    "construction",
+    "contracts",
+    "daily-report",
+    "estimating",
+    "punch-list",
+    "quantity-surveying",
+    "rfi",
     "safety",
-    "skills"
+    "scheduling",
+    "skills",
+    "submittals"
   ]
 }

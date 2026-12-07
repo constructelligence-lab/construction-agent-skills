@@ -1,10 +1,10 @@
 ---
 name: case-study-from-facts
-description: Project case study from the facts for construction and design work, covering marketing, case-study, bd. You have finished a job worth writing about and need a case study for the website, a proposal or a prequalification pack — without inventing anything and without breaching confidentiality. Use when the user asks for help with project case study from the facts, or is working on marketing, case-study, bd in a construction, engineering or design context. Produces a reviewable draft, never a final answer.
+description: Write a construction or design project case study for a website, proposal, bid or prequalification pack using only the facts supplied — the challenge, what was done, evidenced outcomes and who it is relevant for — with unsupported claims flagged and the client named only with permission. Use when a contractor, architect or engineer asks for a case study, project profile, project sheet, portfolio write-up or reference project description.
 license: CC BY 4.0
 section: Business development
 tags: marketing, case-study, bd
-updated: 2026-09-24
+updated: 2026-12-07
 source: construction-prompts/prompts/10-business-development/01-case-study-from-facts.md
 ---
 
@@ -15,49 +15,36 @@ prequalification pack — without inventing anything and without breaching confi
 
 ## Inputs to collect
 
-Ask the user for any of these you do not already have. Never invent project facts, dates,
-costs or clause references to fill a gap.
+Ask for anything below that the user has not already given, in one message, and work with partial
+answers where you can. Never add a number, an award or a quote that was not supplied.
 
-- `{{approach}}`
-- `{{challenges}}`
-- `{{client_and_sector}}`
-- `{{company_type}}`
-- `{{outcomes}}`
-- `{{project_name_descriptor}}`
-- `{{reference_permission}}`
-- `{{scope}}`
-- `{{value_and_duration}}`
+- **The project** — Name, or a descriptor if the client cannot be named.
+- **Client and sector** — Client type and sector.
+- **Value and duration** — The value band and the programme length.
+- **Scope** — What your company delivered.
+- **Challenges** — Constraints and problems that made it hard.
+- **What you did differently** — The approach, specifically.
+- **Outcomes, with evidence** — Dates met, cost, safety, quality, client feedback — and the source for each.
+- **Permission** — Has the client agreed to be named? Can you use their quote or images?
+- **Where it will be used** — Website, proposal, prequalification form (and its word limit).
 
 ## Instructions
 
-```text
-You are a bid writer at a {{company_type}} contractor writing a project case study.
-
-Project: {{project_name_descriptor}}
-Client type and sector: {{client_and_sector}}
-Value band and duration: {{value_and_duration}}
-Scope we delivered: {{scope}}
-Constraints and challenges: {{challenges}}
-What we did that was different: {{approach}}
-Outcome with evidence: {{outcomes}}
-Client agreement to reference: {{reference_permission}}
-
-Write the case study in this structure, 400 to 600 words:
-1. The project in three lines a busy reader can absorb.
-2. The challenge, described in terms the client would recognise.
-3. What we did, specific and concrete, no superlatives.
-4. The outcome, using only the numbers I gave you.
-5. A short closing line identifying who this work is relevant for.
-
-Rules: no invented statistics, no client name if permission was not given (use a
-descriptor), and no claims about performance I have not evidenced. Flag anything in my
-brief that reads like a claim without proof.
-```
+1. Write the case study in this structure, 400 to 600 words (or the form's limit):
+   1. The project in three lines a busy reader can absorb.
+   2. The challenge, described in terms the client would recognise.
+   3. What you did, specific and concrete, no superlatives.
+   4. The outcome, using only the numbers supplied.
+   5. A short closing line identifying who this work is relevant for.
+2. If permission to name the client was not given, use a descriptor ("a regional NHS trust", "a national
+   logistics operator").
+3. After the text, list every claim that needs evidence before publication, and anything that may be
+   commercially confidential (values, margins, programme details).
 
 ## What good output looks like
 
-- Specific and modest: numbers only where you supplied them, and named claims flagged.
-- Reads as a record of work rather than marketing, which is what makes it credible to a
+- Specific and modest: numbers only where you supplied them, and unsupported claims flagged.
+- Reads as a record of work rather than marketing, which is what makes it credible to a procurement panel.
 - Ends by telling the reader whether this is relevant to them, which is what a case study is for.
 
 ## Follow-ups
@@ -65,6 +52,11 @@ brief that reads like a claim without proof.
 - "Cut this to 150 words for a prequalification submission, keeping the specifics."
 - "Rewrite the challenge section from the client's point of view rather than ours."
 - "List every claim in this text that needs evidence before we publish it."
+
+## Worked example
+
+[examples/live-hospital-ward-refurb.md](examples/live-hospital-ward-refurb.md) — refurbishing wards in a
+working hospital.
 
 ## Guardrails
 

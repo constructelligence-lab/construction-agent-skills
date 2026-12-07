@@ -17,8 +17,12 @@ BEGIN = "<!-- begin:index -->"
 END = "<!-- end:index -->"
 BADGE_BEGIN = "<!-- begin:badge -->"
 BADGE_END = "<!-- end:badge -->"
+FINDER = SKILLS / "construction-skill-finder" / "SKILL.md"
+FINDER_BEGIN = "<!-- begin:finder -->"
+FINDER_END = "<!-- end:finder -->"
 
 SECTION_ORDER = [
+    "Start here",
     "Preconstruction",
     "Estimating and takeoff",
     "Architecture and design",
@@ -26,6 +30,7 @@ SECTION_ORDER = [
     "Engineering",
     "Scheduling and planning",
     "Site and field operations",
+    "Quality, documents and closeout",
     "Safety and compliance",
     "Contracts and commercial",
     "Business development",
@@ -33,15 +38,17 @@ SECTION_ORDER = [
 ]
 
 SECTION_BLURB = {
+    "Start here": "Not sure which skill you need? Describe the task and this one picks it.",
     "Preconstruction": "Qualifying work, framing the programme, finding risk before you price it.",
-    "Estimating and takeoff": "Sanity checks, pricing narratives and takeoff review.",
+    "Estimating and takeoff": "Sanity checks, pricing narratives, takeoff review and value engineering.",
     "Architecture and design": "Briefs, specifications, code topics and design review.",
     "Visualisation and rendering": "Image prompts, iteration and critique before a client sees it.",
     "Engineering": "Structural and MEP sense checks, with an engineer and never instead of one.",
-    "Scheduling and planning": "Narratives, look-aheads and the records a delay claim is built from.",
-    "Site and field operations": "Turning field notes into records somebody can act on.",
-    "Safety and compliance": "Task-specific safety documents, written with a competent person.",
-    "Contracts and commercial": "Notices, risk reviews and payment narratives, drafted for review.",
+    "Scheduling and planning": "Narratives, look-aheads and time impact analysis for delay claims.",
+    "Site and field operations": "Turning field notes, photos and meetings into records somebody can act on.",
+    "Quality, documents and closeout": "Submittals, drawing control, inspection plans and the handover file.",
+    "Safety and compliance": "Task-specific safety documents and method statements, written with a competent person.",
+    "Contracts and commercial": "Notices, contract reviews, payment, buyout and cost forecasting, drafted for review.",
     "Business development": "Case studies, proposals and the writing that wins the next job.",
     "Automation and analysis": "For the person who would rather script it than retype it.",
 }
@@ -94,6 +101,9 @@ def load_skills() -> list[dict]:
                 "updated": str(meta.get("updated", "")),
                 "source": str(meta.get("source", "")),
                 "path": path.relative_to(ROOT).as_posix(),
+                "example": next((p.relative_to(ROOT).as_posix() for p in sorted((path.parent / "examples").glob("*.md"))), ""),
+                "has_scripts": (path.parent / "scripts").is_dir(),
+                "has_templates": (path.parent / "templates").is_dir(),
             }
         )
     return entries
@@ -119,6 +129,18 @@ def render(entries: list[dict]) -> str:
             out.append(f"| {label} | {entry['summary']} | {tags} |")
         out.append("")
     return "\n".join(out).rstrip() + "\n"
+
+
+def render_finder(entries: list[dict]) -> str:
+    """The routing table inside the finder skill, so it always lists every skill."""
+    out = ["| Section | Skill | Use it when |", "| --- | --- | --- |"]
+    for section in SECTION_ORDER:
+        group = sorted((e for e in entries if e["section"] == section and e["name"] != "construction-skill-finder"),
+                       key=lambda e: (e["source"], e["name"]))
+        for entry in group:
+            extra = " *(includes a script)*" if entry["has_scripts"] else ""
+            out.append(f"| {section} | `{entry['name']}` | {entry['summary']}{extra} |")
+    return "\n".join(out) + "\n"
 
 
 def render_badge(count: int, sections: int) -> str:
@@ -162,6 +184,9 @@ def main() -> int:
         text = replace_block(text, BEGIN, END, render(entries))
         text = replace_block(text, BADGE_BEGIN, BADGE_END, render_badge(len(entries), sections))
         README.write_text(text, encoding="utf-8")
+
+    if FINDER.exists():
+        FINDER.write_text(replace_block(FINDER.read_text(encoding="utf-8"), FINDER_BEGIN, FINDER_END, render_finder(entries).rstrip("\n")), encoding="utf-8")
 
     print(f"indexed {len(entries)} skills across {sections} sections")
     return 0

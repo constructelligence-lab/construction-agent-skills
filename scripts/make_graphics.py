@@ -200,6 +200,61 @@ def sections(root):
     return sorted(collections.Counter(s["section"] for s in skills).items(), key=lambda kv: -kv[1])
 
 
+def make_skill_map(root: Path) -> str:
+    """docs/skill-map.svg: every skill by section, read from the index so it cannot drift."""
+    import json
+    import sys as _sys
+    _sys.path.insert(0, str(root / "scripts"))
+    import build_index as bi
+
+    skills = json.loads((root / "index" / "skills.json").read_text(encoding="utf-8"))["skills"]
+    groups = [(sec, [s["name"] for s in skills if s["section"] == sec]) for sec in bi.SECTION_ORDER]
+    groups = [(sec, names) for sec, names in groups if names]
+    cols, cw, gap, x0, y0, line = 3, 350, 35, 40, 118, 20
+    heights = [56 + len(names) * line + 52 for _, names in groups]
+    rows = [groups[i:i + cols] for i in range(0, len(groups), cols)]
+    row_h = [max(heights[i:i + cols]) for i in range(0, len(groups), cols)]
+    H = y0 + sum(row_h) + 12 * (len(rows) - 1) + 90
+    W = 1200
+    total = len(skills)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
+           f'aria-label="Map of the {total} skills across {len(groups)} sections">',
+           '  <title>Skill map</title>',
+           '  <defs>\n    <style>',
+           '      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }',
+           '      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }',
+           '      .sec { font-size: 14.5px; font-weight: 700; }',
+           '      .cnt { font-size: 11.5px; fill: #57606a; }',
+           '      .item { font-size: 11.5px; fill: #1f2328; }',
+           '      .blurb { font-size: 12px; fill: #6e7781; }',
+           '    </style>\n  </defs>',
+           f'  <rect x="0" y="0" width="{W}" height="{H}" fill="#ffffff"/>',
+           f'  <text class="t" x="40" y="52" font-size="20" font-weight="700">Skill map: {total} skills across {len(groups)} sections</text>',
+           '  <text class="t" x="40" y="76" font-size="13" fill="#57606a">Each skill is a folder with a SKILL.md and a worked example. '
+           'Install them all as a plugin, or copy the folders you want.</text>',
+           '  <line x1="40" y1="94" x2="1160" y2="94" stroke="#d8dee4"/>']
+    y = y0
+    for row, rh in zip(rows, row_h):
+        for k, (sec, names) in enumerate(row):
+            x = x0 + k * (cw + gap)
+            out.append(f'  <g>\n    <rect x="{x}" y="{y}" width="{cw}" height="{rh}" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>')
+            out.append(f'    <text class="t sec" x="{x + 20}" y="{y + 28}">{esc(sec)}</text>')
+            n = len(names)
+            out.append(f'    <text class="t cnt" x="{x + cw - 20}" y="{y + 28}" text-anchor="end">{n} skill{"s" if n != 1 else ""}</text>')
+            for j, name in enumerate(names):
+                out.append(f'    <text class="t m item" x="{x + 20}" y="{y + 54 + j * line}">{esc(name)}</text>')
+            blurb = bi.SECTION_BLURB.get(sec, "")
+            lines = wrap(blurb, 50)[:2] if blurb else []
+            for j, text in enumerate(lines):
+                out.append(f'    <text class="t blurb" x="{x + 20}" y="{y + rh - 34 + j * 17 + (17 if len(lines) == 1 else 0)}">{esc(text)}</text>')
+            out.append('  </g>')
+        y += rh + 12
+    out.append(f'  <text class="t" x="40" y="{H - 40}" font-size="12" fill="#6e7781">constructelligence-lab / construction-agent-skills · CC BY 4.0</text>')
+    out.append(f'  <text class="t" x="40" y="{H - 20}" font-size="12" fill="#6e7781">constructelligence.co</text>')
+    out.append('</svg>')
+    return "\n".join(out) + "\n"
+
+
 if __name__ == "__main__":
     HERE = Path(__file__).resolve().parent.parent
     out = HERE / "assets"
@@ -207,3 +262,4 @@ if __name__ == "__main__":
     n = sum(v for _, v in items)
     build(out, "skills", make_tile_grid, f"{n} agent skills", "Installable skills for Claude Code and any agent that reads SKILL.md.", items, "skills",
           f"{n} agent skills in {len(items)} sections", "Reviewable drafts", "Each skill produces a reviewable draft, never a final answer.")
+    (HERE / "docs" / "skill-map.svg").write_text(make_skill_map(HERE), encoding="utf-8")

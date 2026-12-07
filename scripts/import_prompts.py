@@ -8,9 +8,11 @@ inputs to collect, instructions, expected output, follow-ups and guardrails.
 Usage:
   python3 scripts/import_prompts.py [--source ../../construction-prompts/prompts]
 
-The generated files are committed, so this only needs to run when the prompt
-library changes. It never overwrites a SKILL.md that has been edited by hand
-unless --force is passed.
+Since 2.0.0 every skill is maintained by hand (descriptions, plain-English
+inputs, agent instructions and worked examples). Use this only to draft a NEW
+skill from a new prompt, then rewrite it by hand: the validator rejects the
+generated boilerplate. Never run it with --force on existing skills, which
+would overwrite the hand-written versions.
 """
 
 from __future__ import annotations

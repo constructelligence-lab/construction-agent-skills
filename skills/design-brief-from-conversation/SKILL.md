@@ -1,50 +1,42 @@
 ---
 name: design-brief-from-conversation
-description: Design brief from a client conversation for construction and design work, covering brief, client, architecture. You have come out of a client meeting with scattered notes and need a written brief that the client can confirm or correct before design work starts. Use when the user asks for help with design brief from a client conversation, or is working on brief, client, architecture in a construction, engineering or design context. Produces a reviewable draft, never a final answer.
+description: Turn notes or a transcript from a client meeting into a one-page design brief — the client's goals in their words, accommodation, constraints, decisions taken and deferred, and the open questions — with every inference marked for confirmation. Use when an architect or designer has meeting notes, a call transcript or a client conversation and asks for a brief, a project brief, a client requirements summary, or a write-up to send back to the client for confirmation.
 license: CC BY 4.0
 section: Architecture and design
 tags: brief, client, architecture
-updated: 2026-09-24
-source: construction-prompts/prompts/03-architecture/01-design-brief-from-conversation.md
+updated: 2026-12-07
+source: construction-prompts/prompts/03-architecture-and-design/01-design-brief-from-conversation.md
 ---
 
 # Design brief from a client conversation
 
-You have come out of a client meeting with scattered notes and need a written brief that the client
-can confirm or correct before design work starts.
+You have come out of a client meeting with scattered notes and need a written brief that the client can
+confirm or correct before design work starts.
 
 ## Inputs to collect
 
-Ask the user for any of these you do not already have. Never invent project facts, dates,
-costs or clause references to fill a gap.
+Ask for anything below that the user has not already given, in one message, and work with partial
+answers where you can. Never add a requirement the client did not state.
 
-- `{{budget_signals}}`
-- `{{client_organisation}}`
-- `{{meeting_notes}}`
-- `{{programme_signals}}`
-- `{{project_type}}`
-- `{{site_context}}`
+- **The notes** — Your meeting notes, a transcript or a voice-note summary, as raw as they are.
+- **Project and client** — What type of project, and who is the client organisation?
+- **Site** — What you know about the site and its planning context.
+- **Budget signals** — Anything said about money, even indirectly.
+- **Programme signals** — Anything said about dates, occupancy or funding deadlines.
 
 ## Instructions
 
-```text
-You are an architect's project lead writing up a first meeting with a client.
-
-Project: {{project_type}} for {{client_organisation}}
-Notes from the meeting: {{meeting_notes}}
-Site and planning context: {{site_context}}
-Budget signals: {{budget_signals}}
-Programme signals: {{programme_signals}}
-
-Write a design brief with these sections, and keep it under one page:
-1. What the client is trying to achieve, in their words rather than ours.
-2. Accommodation and area requirements, with anything unresolved marked as open.
-3. Constraints we know about: site, planning, budget, programme.
-4. Decisions taken, decisions deferred, and who owns each.
-5. The three questions that most need an answer before we design.
-
-Mark anything you inferred rather than heard with [to confirm].
-```
+1. Read the notes and sort every statement into: something the client said, something the user
+   inferred, and something nobody has decided yet.
+2. Write the brief, on one page, with these sections:
+   1. What the client is trying to achieve, in their words rather than ours.
+   2. Accommodation and area requirements, with anything unresolved marked as open.
+   3. Constraints you know about: site, planning, budget, programme.
+   4. Decisions taken, decisions deferred, and who owns each.
+   5. The three questions that most need an answer before design starts.
+3. Mark anything inferred rather than heard with `[to confirm]`.
+4. Note anything that projects of this type usually need to discuss but the notes do not mention,
+   as a short list below the brief, not inside it.
 
 ## What good output looks like
 
@@ -57,6 +49,10 @@ Mark anything you inferred rather than heard with [to confirm].
 - "Turn the [to confirm] items into a numbered list of questions for the client email."
 - "Rewrite section one so it could be pasted into a fee proposal without further editing."
 - "What did the client not talk about that projects like this always need to discuss?"
+
+## Worked example
+
+[examples/community-library.md](examples/community-library.md) — a library extension, from rough notes.
 
 ## Guardrails
 

@@ -1,13 +1,13 @@
 {
-  "generated_on": "2026-09-24",
-  "count": 28,
-  "sections": 11,
+  "generated_on": "2026-12-07",
+  "count": 43,
+  "sections": 13,
   "skills": [
     {
       "name": "bid-go-no-go",
       "title": "Bid qualification: go or no-go",
       "summary": "An invitation to bid lands and you need a defensible recommendation before you spend a week estimating it.",
-      "description": "Bid qualification: go or no-go for construction and design work, covering bidding, risk, preconstruction. An invitation to bid lands and you need a defensible recommendation before you spend a week estimating it. Use when the user asks for help with bid qualification: go or no-go, or is working on bidding, risk, preconstruction in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Decide whether a contractor should bid a job, and produce a scored go / no-go recommendation with the reasons, the questions to answer first and what would flip the decision. Use when an invitation to bid, ITT, RFP or tender arrives and someone asks \"should we bid this?\", \"is this job worth chasing?\", wants a bid/no-bid or go/no-go assessment, bid qualification, or a decision on whether to spend estimating time. Not for pricing the work itself.",
       "section": "Preconstruction",
       "tags": [
         "bidding",
@@ -15,15 +15,18 @@
         "preconstruction"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/01-preconstruction/01-bid-go-no-go.md",
-      "path": "skills/bid-go-no-go/SKILL.md"
+      "path": "skills/bid-go-no-go/SKILL.md",
+      "example": "skills/bid-go-no-go/examples/regional-school-extension.md",
+      "has_scripts": true,
+      "has_templates": true
     },
     {
       "name": "case-study-from-facts",
       "title": "Project case study from the facts",
       "summary": "You have finished a job worth writing about and need a case study for the website, a proposal or a prequalification pack \u2014 without inventing anything and without breaching confidentiality.",
-      "description": "Project case study from the facts for construction and design work, covering marketing, case-study, bd. You have finished a job worth writing about and need a case study for the website, a proposal or a prequalification pack \u2014 without inventing anything and without breaching confidentiality. Use when the user asks for help with project case study from the facts, or is working on marketing, case-study, bd in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Write a construction or design project case study for a website, proposal, bid or prequalification pack using only the facts supplied \u2014 the challenge, what was done, evidenced outcomes and who it is relevant for \u2014 with unsupported claims flagged and the client named only with permission. Use when a contractor, architect or engineer asks for a case study, project profile, project sheet, portfolio write-up or reference project description.",
       "section": "Business development",
       "tags": [
         "marketing",
@@ -31,15 +34,18 @@
         "bd"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/10-business-development/01-case-study-from-facts.md",
-      "path": "skills/case-study-from-facts/SKILL.md"
+      "path": "skills/case-study-from-facts/SKILL.md",
+      "example": "skills/case-study-from-facts/examples/live-hospital-ward-refurb.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "change-order-pricing-narrative",
       "title": "Change order pricing narrative",
       "summary": "The numbers are agreed internally and now need to be presented so they are hard to argue with \u2014 typically for a priced change that a client or a subcontractor will scrutinise.",
-      "description": "Change order pricing narrative for construction and design work, covering change-orders, commercial, pricing. The numbers are agreed internally and now need to be presented so they are hard to argue with \u2014 typically for a priced change that a client or a subcontractor will scrutinise. Use when the user asks for help with change order pricing narrative, or is working on change-orders, commercial, pricing in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Write the narrative that sits above a priced change order, variation or extra \u2014 what changed, the contractual pricing method, the cost build-up in plain words, the time effect and the ask \u2014 in a tone that is hard to argue with. Use when someone needs to present, justify or explain a change order, variation, PCO, change request, extra work claim or quotation for changed scope to a client, owner or quantity surveyor.",
       "section": "Estimating and takeoff",
       "tags": [
         "change-orders",
@@ -47,15 +53,37 @@
         "pricing"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/02-estimating/03-change-order-pricing-narrative.md",
-      "path": "skills/change-order-pricing-narrative/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/02-estimating-and-takeoff/03-change-order-pricing-narrative.md",
+      "path": "skills/change-order-pricing-narrative/SKILL.md",
+      "example": "skills/change-order-pricing-narrative/examples/relocated-plant-room-door.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "closeout-and-om-checklist",
+      "title": "Closeout and O&M checklist",
+      "summary": "Handover is approaching and you need every closeout deliverable \u2014 O&M manuals, as-builts, warranties, certificates, training \u2014 listed with an owner and a status.",
+      "description": "Build a project closeout and handover checklist \u2014 O&M manuals, as-built drawings, warranties, test and commissioning certificates, attic stock, training, keys, statutory approvals, final account items and retention \u2014 drawn from the specification and contract, with an owner and status for each and the items that block practical completion. Use when a contractor or project manager is approaching handover, substantial or practical completion, preparing the O&M manual, health and safety file, closeout documents, or asks \"what do we need to hand over?\".",
+      "section": "Quality, documents and closeout",
+      "tags": [
+        "closeout",
+        "handover",
+        "documents"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/closeout-and-om-checklist/SKILL.md",
+      "example": "skills/closeout-and-om-checklist/examples/primary-school-handover.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "code-and-accessibility-checklist",
       "title": "Code and accessibility checklist for a design review",
       "summary": "You want a structured set of compliance questions to work through for a design, recognising that the model does not know your local code and must not be treated as knowing it.",
-      "description": "Code and accessibility checklist for a design review for construction and design work, covering code, accessibility, compliance. You want a structured set of compliance questions to work through for a design, recognising that the model does not know your local code and must not be treated as knowing it. Use when the user asks for help with code and accessibility checklist for a design review, or is working on code, accessibility, compliance in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Produce a building code and accessibility review agenda for a design \u2014 the topics and questions to check, who owns each, which need an early decision and where local amendments often differ \u2014 without stating what the code requires. Use when an architect or designer asks for a code review checklist, accessibility, ADA, Part M or fire code topics to check, a compliance agenda, or \"what code issues should we look at?\" for a project.",
       "section": "Architecture and design",
       "tags": [
         "code",
@@ -63,15 +91,18 @@
         "compliance"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/03-architecture/03-code-and-accessibility-checklist.md",
-      "path": "skills/code-and-accessibility-checklist/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/03-architecture-and-design/03-code-and-accessibility-checklist.md",
+      "path": "skills/code-and-accessibility-checklist/SKILL.md",
+      "example": "skills/code-and-accessibility-checklist/examples/mixed-use-block.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "constructability-risk-review",
       "title": "Constructability risk review of a drawing set",
       "summary": "You are pricing or planning a job and want a structured list of buildability questions before the bid goes in.",
-      "description": "Constructability risk review of a drawing set for construction and design work, covering preconstruction, drawings, risk. You are pricing or planning a job and want a structured list of buildability questions before the bid goes in. Use when the user asks for help with constructability risk review of a drawing set, or is working on preconstruction, drawings, risk in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Review a design or drawing set the way an experienced superintendent would, and list the buildability problems ranked by how expensive they are to find late, each with the trade affected and the question that resolves it. Use when someone asks for a constructability review, buildability check, preconstruction risk review, \"what will go wrong building this?\", or wants questions for a first coordination meeting before pricing or planning a job.",
       "section": "Preconstruction",
       "tags": [
         "preconstruction",
@@ -79,15 +110,37 @@
         "risk"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/01-preconstruction/02-constructability-risk-review.md",
-      "path": "skills/constructability-risk-review/SKILL.md"
+      "path": "skills/constructability-risk-review/SKILL.md",
+      "example": "skills/constructability-risk-review/examples/mid-rise-residential.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "construction-skill-finder",
+      "title": "Construction skill finder",
+      "summary": "You have a construction task and do not know which skill fits, or you want to see what is available.",
+      "description": "Start here for construction, AEC, architecture, engineering and contracting work. Finds the right construction skill for a task and explains what it needs \u2014 bids, estimates, takeoffs, RFIs, submittals, daily reports, punch lists, schedules, delays, safety, method statements, contracts, notices, payment, cost reports, renders, BIM/IFC and closeout. Use when someone asks what construction skills are available, which skill to use, \"can you help with my construction project?\", or describes a construction task without naming a skill.",
+      "section": "Start here",
+      "tags": [
+        "index",
+        "router",
+        "help"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/construction-skill-finder/SKILL.md",
+      "example": "skills/construction-skill-finder/examples/which-skill-for-a-late-answer.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "contract-risk-review",
       "title": "Contract risk review preparation",
       "summary": "A contract or subcontract is on your desk and you want the risk topics organised before it goes to your lawyer, so the expensive hours are spent on judgement rather than on reading out loud.",
-      "description": "Contract risk review preparation for construction and design work, covering contracts, risk, commercial. A contract or subcontract is on your desk and you want the risk topics organised before it goes to your lawyer, so the expensive hours are spent on judgement rather than on reading out loud. Use when the user asks for help with contract risk review preparation, or is working on contracts, risk, commercial in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Prepare a construction contract or subcontract for legal review \u2014 the clauses to read closely, where risk shifts from the standard form, notices and time bars, payment, change, delay, termination and disputes \u2014 and the specific questions to put to the lawyer, without giving legal advice. Use when a contractor, subcontractor or consultant has a contract, subcontract, amendments or a schedule of amendments to review, asks \"what's risky in this contract?\", or is preparing for negotiation or signing.",
       "section": "Contracts and commercial",
       "tags": [
         "contracts",
@@ -95,15 +148,37 @@
         "commercial"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/09-commercial/01-contract-risk-review.md",
-      "path": "skills/contract-risk-review/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/09-contracts-and-commercial/01-contract-risk-review.md",
+      "path": "skills/contract-risk-review/SKILL.md",
+      "example": "skills/contract-risk-review/examples/amended-subcontract.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "cost-to-complete-forecast",
+      "title": "Cost-to-complete forecast",
+      "summary": "It is month end and you need the cost-to-complete forecast, the estimate at completion and the margin, with the movement since last month explained.",
+      "description": "Build or review a construction cost report forecast \u2014 budget, committed, spent, cost to complete, estimate at completion (EAC), variance and margin by cost code or package, with risks and opportunities \u2014 and explain the movement since last month in plain words. Use when a project manager, quantity surveyor or commercial manager needs a monthly cost report, cost value reconciliation (CVR), forecast final cost, estimate at completion, or asks why the margin moved or whether the job will make money.",
+      "section": "Contracts and commercial",
+      "tags": [
+        "cost-report",
+        "forecast",
+        "commercial"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/cost-to-complete-forecast/SKILL.md",
+      "example": "skills/cost-to-complete-forecast/examples/school-month-9-forecast.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "daily-report-from-notes",
       "title": "Daily report from messy field notes",
       "summary": "The day's notes are a mix of texts, voice-note reminders and scribbles, and the report needs to be written before you go home \u2014 with the facts intact and nothing invented.",
-      "description": "Daily report from messy field notes for construction and design work, covering field, records, daily-report. The day's notes are a mix of texts, voice-note reminders and scribbles, and the report needs to be written before you go home \u2014 with the facts intact and nothing invented. Use when the user asks for help with daily report from messy field notes, or is working on field, records, daily-report in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Turn messy site notes, texts, voice-note transcripts and photos into a factual daily report or site diary \u2014 weather, labour, plant, work done, delays, instructions, visitors, safety, tomorrow \u2014 with nothing invented and gaps marked for confirmation. Use when a superintendent, site manager, foreman or site engineer asks to write up the day, a daily log, site diary, daily construction report or field report from rough notes.",
       "section": "Site and field operations",
       "tags": [
         "field",
@@ -111,15 +186,37 @@
         "daily-report"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/07-site-operations/01-daily-report-from-notes.md",
-      "path": "skills/daily-report-from-notes/SKILL.md"
+      "path": "skills/daily-report-from-notes/SKILL.md",
+      "example": "skills/daily-report-from-notes/examples/podium-pour-day.md",
+      "has_scripts": false,
+      "has_templates": true
+    },
+    {
+      "name": "delay-time-impact-narrative",
+      "title": "Delay and time impact narrative",
+      "summary": "A delay event has hit the programme and you need the time impact analysis written up as an extension of time submission a reviewer can follow and test.",
+      "description": "Prepare a time impact analysis (TIA) narrative or extension of time (EOT) submission for a delay event \u2014 the event, the records, the fragnet inserted into the updated programme, the effect on the critical path and completion, concurrency and mitigation \u2014 set out so a reviewer can follow and test it. Use when a contractor needs to support an extension of time, delay claim, time impact analysis, prolongation, or must explain a delay event's effect on the programme to a client, engineer or contract administrator.",
+      "section": "Scheduling and planning",
+      "tags": [
+        "delay",
+        "eot",
+        "claims"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/delay-time-impact-narrative/SKILL.md",
+      "example": "skills/delay-time-impact-narrative/examples/late-design-roof-drains.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "design-brief-from-conversation",
       "title": "Design brief from a client conversation",
       "summary": "You have come out of a client meeting with scattered notes and need a written brief that the client can confirm or correct before design work starts.",
-      "description": "Design brief from a client conversation for construction and design work, covering brief, client, architecture. You have come out of a client meeting with scattered notes and need a written brief that the client can confirm or correct before design work starts. Use when the user asks for help with design brief from a client conversation, or is working on brief, client, architecture in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Turn notes or a transcript from a client meeting into a one-page design brief \u2014 the client's goals in their words, accommodation, constraints, decisions taken and deferred, and the open questions \u2014 with every inference marked for confirmation. Use when an architect or designer has meeting notes, a call transcript or a client conversation and asks for a brief, a project brief, a client requirements summary, or a write-up to send back to the client for confirmation.",
       "section": "Architecture and design",
       "tags": [
         "brief",
@@ -127,15 +224,18 @@
         "architecture"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/03-architecture/01-design-brief-from-conversation.md",
-      "path": "skills/design-brief-from-conversation/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/03-architecture-and-design/01-design-brief-from-conversation.md",
+      "path": "skills/design-brief-from-conversation/SKILL.md",
+      "example": "skills/design-brief-from-conversation/examples/community-library.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "design-review-agenda",
       "title": "Design review agenda that finds problems",
       "summary": "You are running a design or coordination review and want an agenda that surfaces conflicts rather than walking through the drawings in order.",
-      "description": "Design review agenda that finds problems for construction and design work, covering coordination, meetings, design. You are running a design or coordination review and want an agenda that surfaces conflicts rather than walking through the drawings in order. Use when the user asks for help with design review agenda that finds problems, or is working on coordination, meetings, design in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Build a 60-minute design or coordination review agenda that finds problems instead of reading the drawings back \u2014 interfaces first, each item with a question, an owner, the decision expected and the cost of leaving it open. Use when someone is chairing or preparing a design review, coordination meeting, design team meeting, stage review or gateway review and asks for an agenda or how to run it.",
       "section": "Architecture and design",
       "tags": [
         "coordination",
@@ -143,15 +243,37 @@
         "design"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/03-architecture/04-design-review-agenda.md",
-      "path": "skills/design-review-agenda/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/03-architecture-and-design/04-design-review-agenda.md",
+      "path": "skills/design-review-agenda/SKILL.md",
+      "example": "skills/design-review-agenda/examples/lab-building-stage-review.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "drawing-revision-check",
+      "title": "Drawing revision and title block check",
+      "summary": "A new drawing issue has arrived and you need to reconcile it against the register, catch superseded sheets and query revisions that are not explained.",
+      "description": "Check a drawing issue or drawing set against the drawing register \u2014 title block details, revision letters and dates, revision clouds against the revision description, superseded sheets, missing or extra sheets, and status (for construction, for information, preliminary) \u2014 and list what changed and what to query. Use when a contractor, estimator or document controller receives a new drawing issue, transmittal or tender set, needs to update the drawing register, or asks \"what changed in this revision?\" or \"are we building from the latest drawings?\".",
+      "section": "Quality, documents and closeout",
+      "tags": [
+        "drawings",
+        "revisions",
+        "document-control"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/drawing-revision-check/SKILL.md",
+      "example": "skills/drawing-revision-check/examples/architectural-issue-12.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "ifc-data-extraction-script",
       "title": "IFC data extraction script",
       "summary": "You need a repeatable way to pull data out of IFC models \u2014 quantities, spaces, properties \u2014 instead of clicking through them, and you would rather review code than write the boilerplate.",
-      "description": "IFC data extraction script for construction and design work, covering ifc, bim, python, automation. You need a repeatable way to pull data out of IFC models \u2014 quantities, spaces, properties \u2014 instead of clicking through them, and you would rather review code than write the boilerplate. Use when the user asks for help with ifc data extraction script, or is working on ifc, bim, python, automation in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Write and run a Python script with IfcOpenShell that extracts elements, properties and quantities from an IFC (BIM) model into CSV, Excel or JSON \u2014 grouped and totalled, with skipped and unrecognised elements reported rather than dropped. Use when someone wants to pull a schedule, quantity takeoff, element list, property sets (Psets), spaces or areas out of an IFC file exported from Revit, ArchiCAD, Tekla or similar, or asks for BIM data extraction or IFC automation.",
       "section": "Automation and analysis",
       "tags": [
         "ifc",
@@ -160,15 +282,37 @@
         "automation"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/11-automation/01-ifc-data-extraction-script.md",
-      "path": "skills/ifc-data-extraction-script/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/11-automation-and-analysis/01-ifc-data-extraction-script.md",
+      "path": "skills/ifc-data-extraction-script/SKILL.md",
+      "example": "skills/ifc-data-extraction-script/examples/door-schedule-from-ifc.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "inspection-and-test-plan",
+      "title": "Inspection and test plan",
+      "summary": "You need an inspection and test plan that puts the specification's inspections and tests in build order, with hold and witness points and the records each produces.",
+      "description": "Build an inspection and test plan (ITP, quality control plan, QA/QC checklist) for a construction activity or package \u2014 each step with the inspection or test, the acceptance criteria source, frequency, records, and hold, witness and review points for the contractor, designer and client. Use when a contractor, subcontractor or quality manager needs an ITP, QA/QC plan, hold point schedule, quality checklist or test plan for work such as concrete, steel, waterproofing, fire-stopping, M&E installation or commissioning.",
+      "section": "Quality, documents and closeout",
+      "tags": [
+        "quality",
+        "itp",
+        "inspection"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/inspection-and-test-plan/SKILL.md",
+      "example": "skills/inspection-and-test-plan/examples/suspended-slab-pour.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "interior-render-iteration",
       "title": "Interior render: iteration prompt",
       "summary": "The first interior image is close but wrong \u2014 the light, the proportions or the materials \u2014 and you want to change one thing at a time rather than regenerate from scratch.",
-      "description": "Interior render: iteration prompt for construction and design work, covering rendering, interior, iteration. The first interior image is close but wrong \u2014 the light, the proportions or the materials \u2014 and you want to change one thing at a time rather than regenerate from scratch. Use when the user asks for help with interior render: iteration prompt, or is working on rendering, interior, iteration in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Refine an AI-generated interior image one change at a time \u2014 keeping the room, camera, materials and light that already work \u2014 by writing a controlled edit or inpainting prompt with explicit keep and change lists. Use when someone has an interior render or AI image that is close but wrong (light, proportions, furniture, materials) and asks to fix, tweak, iterate, edit or adjust it without regenerating from scratch.",
       "section": "Visualisation and rendering",
       "tags": [
         "rendering",
@@ -176,15 +320,18 @@
         "iteration"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/04-visualisation/02-interior-render-iteration.md",
-      "path": "skills/interior-render-iteration/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/04-visualisation-and-rendering/02-interior-render-iteration.md",
+      "path": "skills/interior-render-iteration/SKILL.md",
+      "example": "skills/interior-render-iteration/examples/hotel-room-fix.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "job-cost-analysis-in-python",
       "title": "Job cost analysis in Python or pandas",
       "summary": "Your accounting system will give you a job cost export but not the analysis you want, and the work is repetitive enough to script rather than rebuild in a spreadsheet every month.",
-      "description": "Job cost analysis in Python or pandas for construction and design work, covering job-cost, python, analysis, automation. Your accounting system will give you a job cost export but not the analysis you want, and the work is repetitive enough to script rather than rebuild in a spreadsheet every month. Use when the user asks for help with job cost analysis in python or pandas, or is working on job-cost, python, analysis, automation in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Write and run a Python (pandas) script that analyses a construction job cost export \u2014 budget versus actual, cost to date, committed cost, variance and trends by job, phase and cost code \u2014 validating the columns, reporting every excluded row and showing the arithmetic an accountant can check. Use when someone has a job cost report, WIP, cost detail or general ledger export from Sage, Viewpoint Vista, Procore, Foundation, CMiC, Quickbooks or a spreadsheet and wants analysis, a variance report or an automated monthly cost review.",
       "section": "Automation and analysis",
       "tags": [
         "job-cost",
@@ -193,15 +340,18 @@
         "automation"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/11-automation/02-job-cost-analysis-in-python.md",
-      "path": "skills/job-cost-analysis-in-python/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/11-automation-and-analysis/02-job-cost-analysis-in-python.md",
+      "path": "skills/job-cost-analysis-in-python/SKILL.md",
+      "example": "skills/job-cost-analysis-in-python/examples/monthly-variance-report.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "jsha-from-task-description",
       "title": "Job safety analysis from a task description",
       "summary": "You are preparing a task-specific safety analysis and want a structured first draft to edit with the crew, rather than starting from a template that says nothing about this job.",
-      "description": "Job safety analysis from a task description for construction and design work, covering safety, jsha, field. You are preparing a task-specific safety analysis and want a structured first draft to edit with the crew, rather than starting from a template that says nothing about this job. Use when the user asks for help with job safety analysis from a task description, or is working on safety, jsha, field in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Draft a task-specific job safety analysis (JSA, JHA, JSHA, task risk assessment) from a description of the work \u2014 steps as the crew actually does them, hazards per step, controls ranked by the hierarchy of controls, pre-start checks and stop-work triggers \u2014 for a competent person to review with the crew. Use when someone needs a JSA, JHA, pre-task plan, task hazard analysis or risk assessment for a specific construction task.",
       "section": "Safety and compliance",
       "tags": [
         "safety",
@@ -209,15 +359,18 @@
         "field"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/08-safety/01-jsha-from-task-description.md",
-      "path": "skills/jsha-from-task-description/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/08-safety-and-compliance/01-jsha-from-task-description.md",
+      "path": "skills/jsha-from-task-description/SKILL.md",
+      "example": "skills/jsha-from-task-description/examples/rooftop-hvac-unit-replacement.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "load-path-sanity-check",
       "title": "Structural load path sanity check",
       "summary": "You are preparing for a coordination or value-engineering discussion and want the obvious load path and stability questions on the table.",
-      "description": "Structural load path sanity check for construction and design work, covering structure, review, engineering. You are preparing for a coordination or value-engineering discussion and want the obvious load path and stability questions on the table. Use when the user asks for help with structural load path sanity check, or is working on structure, review, engineering in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Sense-check a structural scheme for coordination \u2014 vertical load path continuity, lateral stability, transfer structures, discipline interfaces that change loads, and what an engineer would still need \u2014 as questions for the engineer of record, never sizes or numbers. Use when an architect, contractor or project manager asks whether a structural scheme hangs together, about load paths, transfers, bracing, stability, or wants structural questions before a coordination or value-engineering meeting.",
       "section": "Engineering",
       "tags": [
         "structure",
@@ -225,15 +378,18 @@
         "engineering"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/05-engineering/01-load-path-sanity-check.md",
-      "path": "skills/load-path-sanity-check/SKILL.md"
+      "path": "skills/load-path-sanity-check/SKILL.md",
+      "example": "skills/load-path-sanity-check/examples/steel-office-with-atrium.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "lookahead-constraint-sweep",
       "title": "Three-week lookahead constraint sweep",
       "summary": "You are building the next three-week lookahead and want to remove constraints before they stop work, rather than reporting them after the fact.",
-      "description": "Three-week lookahead constraint sweep for construction and design work, covering lookahead, field, planning. You are building the next three-week lookahead and want to remove constraints before they stop work, rather than reporting them after the fact. Use when the user asks for help with three-week lookahead constraint sweep, or is working on lookahead, field, planning in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Sweep a three-week (or six-week) lookahead for constraints \u2014 design, materials, labour, equipment, access, permits, inspections, predecessor work \u2014 testing whether each is truly cleared, who must act by when, the early warning sign and the fallback work. Use when a superintendent, foreman or planner is building or reviewing a lookahead schedule, short-interval plan, last planner make-ready, or asks \"what will stop work in the next few weeks?\".",
       "section": "Scheduling and planning",
       "tags": [
         "lookahead",
@@ -241,15 +397,37 @@
         "planning"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/06-scheduling/02-lookahead-constraint-sweep.md",
-      "path": "skills/lookahead-constraint-sweep/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/06-scheduling-and-planning/02-lookahead-constraint-sweep.md",
+      "path": "skills/lookahead-constraint-sweep/SKILL.md",
+      "example": "skills/lookahead-constraint-sweep/examples/fit-out-weeks-14-16.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "meeting-minutes-and-action-log",
+      "title": "Meeting minutes and action log",
+      "summary": "A meeting is over and you need minutes with decisions, actions, owners and dates, and a running action log that carries open items forward.",
+      "description": "Turn notes or a transcript from a construction meeting \u2014 progress meeting, OAC (owner-architect-contractor), site coordination, design team or subcontractor meeting \u2014 into minutes with decisions, actions, owners and due dates, plus a running action log that carries open items forward. Use when someone asks to write up minutes, meeting notes, an action tracker or action log, or \"what did we agree?\" from a meeting recording, Teams or Zoom transcript, or rough notes.",
+      "section": "Site and field operations",
+      "tags": [
+        "meetings",
+        "minutes",
+        "actions"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/meeting-minutes-and-action-log/SKILL.md",
+      "example": "skills/meeting-minutes-and-action-log/examples/progress-meeting-9.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "mep-coordination-clash-triage",
       "title": "MEP coordination and clash triage",
       "summary": "You have a clash report or a coordination problem list and need to decide which clashes matter, in what order to resolve them, and who should move.",
-      "description": "MEP coordination and clash triage for construction and design work, covering mep, coordination, bim. You have a clash report or a coordination problem list and need to decide which clashes matter, in what order to resolve them, and who should move. Use when the user asks for help with mep coordination and clash triage, or is working on mep, coordination, bim in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Triage an MEP clash report or coordination issue list \u2014 real clash or modelling artefact, which service moves and why, the cost of fixing it in the field, who decides and by when \u2014 and find the pattern behind the clashes. Use when someone has a Navisworks, Revizto, Solibri, BIM 360 or ACC clash detection report, a list of services conflicts, or asks how to prioritise, resolve or run MEP coordination and clash detection meetings.",
       "section": "Engineering",
       "tags": [
         "mep",
@@ -257,15 +435,37 @@
         "bim"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/05-engineering/02-mep-coordination-clash-triage.md",
-      "path": "skills/mep-coordination-clash-triage/SKILL.md"
+      "path": "skills/mep-coordination-clash-triage/SKILL.md",
+      "example": "skills/mep-coordination-clash-triage/examples/hospital-corridor-clashes.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "method-statement-draft",
+      "title": "Method statement draft",
+      "summary": "You need a method statement for a specific activity that describes how this crew will do this job, not a generic template with the job name changed.",
+      "description": "Draft a construction method statement (work method statement, SWMS, safe system of work, the \"MS\" in RAMS) for a specific activity \u2014 scope, sequence, resources, plant, permits, inspections, environmental controls, emergency arrangements and sign-off \u2014 that the crew can actually follow. Use when a subcontractor, site manager or engineer must write or review a method statement, work plan or RAMS submission for an activity such as a lift, excavation, demolition, pour or installation.",
+      "section": "Safety and compliance",
+      "tags": [
+        "method-statement",
+        "rams",
+        "planning"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/method-statement-draft/SKILL.md",
+      "example": "skills/method-statement-draft/examples/precast-stair-install.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "notice-letter-draft",
       "title": "Notice letter draft",
-      "summary": "An event has occurred and the contract requires written notice.",
-      "description": "Notice letter draft for construction and design work, covering notices, claims, correspondence. An event has occurred and the contract requires written notice. Use when the user asks for help with notice letter draft, or is working on notices, claims, correspondence in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "summary": "An event has occurred and the contract requires written notice under a specific clause, within a time limit.",
+      "description": "Draft a contractual notice \u2014 of delay, extension of time, compensation event, change, claim, early warning or a reservation of rights \u2014 under a named clause, setting out the facts chronologically, the effect so far and what is reserved, in neutral language, with unsupported statements flagged. Use when a contractor or subcontractor needs to give notice under a construction contract (JCT, NEC, FIDIC, AIA, ConsensusDocs or bespoke), is worried about a time bar, or asks for a notice letter, delay notice or claim notification.",
       "section": "Contracts and commercial",
       "tags": [
         "notices",
@@ -273,15 +473,37 @@
         "correspondence"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/09-commercial/02-notice-letter-draft.md",
-      "path": "skills/notice-letter-draft/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/09-contracts-and-commercial/02-notice-letter-draft.md",
+      "path": "skills/notice-letter-draft/SKILL.md",
+      "example": "skills/notice-letter-draft/examples/late-access-to-level-3.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "pay-application-check",
+      "title": "Pay application check",
+      "summary": "A payment application has landed \u2014 your subcontractor's, or your own before it goes to the client \u2014 and it needs checking before anyone signs it.",
+      "description": "Check a construction payment application, progress claim or pay app (AIA G702/G703-style schedule of values, interim valuation or subcontractor application) \u2014 the arithmetic, percent complete against previous, retention, previously certified amounts, stored materials, change orders and over-billing \u2014 and list what to query before certifying or submitting. Use when someone asks to review, check, audit or reconcile a pay application, payment claim, application for payment, requisition or interim valuation.",
+      "section": "Contracts and commercial",
+      "tags": [
+        "payment",
+        "commercial",
+        "review"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/pay-application-check/SKILL.md",
+      "example": "skills/pay-application-check/examples/fit-out-application-6.md",
+      "has_scripts": true,
+      "has_templates": true
     },
     {
       "name": "photorealistic-exterior-render",
       "title": "Photorealistic exterior render prompt",
       "summary": "You need a client-ready exterior visual quickly, before the model is advanced enough for a proper render, or to explore a fa\u00e7ade direction.",
-      "description": "Photorealistic exterior render prompt for construction and design work, covering rendering, visualisation, marketing. You need a client-ready exterior visual quickly, before the model is advanced enough for a proper render, or to explore a fa\u00e7ade direction. Use when the user asks for help with photorealistic exterior render prompt, or is working on rendering, visualisation, marketing in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Write an image-generation prompt for a photorealistic architectural exterior \u2014 building, materials, camera, light, season and context \u2014 tuned for Midjourney, DALL-E, Stable Diffusion, Flux or similar, with variants and a negative list that removes the usual AI artefacts. Use when an architect, designer or developer wants an exterior render, architectural visualisation, fa\u00e7ade study, marketing image or \"make this building look real\" prompt, especially before a proper 3D render exists.",
       "section": "Visualisation and rendering",
       "tags": [
         "rendering",
@@ -289,15 +511,18 @@
         "marketing"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/04-visualisation/01-photorealistic-exterior-render.md",
-      "path": "skills/photorealistic-exterior-render/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/04-visualisation-and-rendering/01-photorealistic-exterior-render.md",
+      "path": "skills/photorealistic-exterior-render/SKILL.md",
+      "example": "skills/photorealistic-exterior-render/examples/brick-and-timber-housing.md",
+      "has_scripts": false,
+      "has_templates": true
     },
     {
       "name": "productivity-assumption-stress-test",
       "title": "Productivity assumption stress test",
       "summary": "An estimate depends on production rates you have assumed rather than measured, and you want to know how much of the margin is riding on them.",
-      "description": "Productivity assumption stress test for construction and design work, covering productivity, labour, risk. An estimate depends on production rates you have assumed rather than measured, and you want to know how much of the margin is riding on them. Use when the user asks for help with productivity assumption stress test, or is working on productivity, labour, risk in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Stress-test the labour productivity and production-rate assumptions behind an estimate or programme, show the labour cost at 85, 100 and 115 percent productivity, and name the early indicators to measure on site. Use when someone asks how sensitive an estimate is to productivity, \"what if our crews are slower?\", wants a labour sensitivity analysis, production-rate risk, man-hour or crew-size check, or worries the margin depends on assumed rates.",
       "section": "Estimating and takeoff",
       "tags": [
         "productivity",
@@ -305,15 +530,18 @@
         "risk"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/02-estimating/04-productivity-assumption-stress-test.md",
-      "path": "skills/productivity-assumption-stress-test/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/02-estimating-and-takeoff/04-productivity-assumption-stress-test.md",
+      "path": "skills/productivity-assumption-stress-test/SKILL.md",
+      "example": "skills/productivity-assumption-stress-test/examples/curtain-wall-install.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "programme-and-sequencing-options",
       "title": "Programme and sequencing options",
       "summary": "You have a target completion date and a rough scope, and you want the plausible sequencing options on the table before you build a CPM schedule.",
-      "description": "Programme and sequencing options for construction and design work, covering preconstruction, programme, sequencing. You have a target completion date and a rough scope, and you want the plausible sequencing options on the table before you build a CPM schedule. Use when the user asks for help with programme and sequencing options, or is working on preconstruction, programme, sequencing in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Lay out three genuinely different construction sequencing strategies for a job, each with its steps, duration drivers, cost and risk, and recommend one, naming the assumption it depends on. Use when someone asks how to sequence or phase a build, \"what's the fastest way to build this?\", wants programme options, a construction strategy, a phasing plan or a critical path discussion before building a CPM schedule. Not a replacement for the schedule itself.",
       "section": "Preconstruction",
       "tags": [
         "preconstruction",
@@ -321,15 +549,18 @@
         "sequencing"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/01-preconstruction/03-programme-and-sequencing-options.md",
-      "path": "skills/programme-and-sequencing-options/SKILL.md"
+      "path": "skills/programme-and-sequencing-options/SKILL.md",
+      "example": "skills/programme-and-sequencing-options/examples/clinic-refurbishment.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "proposal-tailoring",
       "title": "Tailoring a proposal to the client's actual concerns",
       "summary": "You have a standard proposal structure and a specific client, and you want the document to answer what *they* are worried about instead of repeating your company history.",
-      "description": "Tailoring a proposal to the client's actual concerns for construction and design work, covering proposals, bidding, bd. You have a standard proposal structure and a specific client, and you want the document to answer what *they* are worried about instead of repeating your company history. Use when the user asks for help with tailoring a proposal to the client's actual concerns, or is working on proposals, bidding, bd in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Restructure a construction or design proposal, bid, tender response or RFP answer around the client's stated priorities and evaluation criteria \u2014 each concern answered with a specific action, evidence and a commitment \u2014 and say what standard material to cut. Use when a contractor, architect or consultant is writing or reviewing a proposal, quality submission, tender response, RFP or RFQ answer, method statement for a bid, or interview presentation for a specific client.",
       "section": "Business development",
       "tags": [
         "proposals",
@@ -337,15 +568,37 @@
         "bd"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/10-business-development/02-proposal-tailoring.md",
-      "path": "skills/proposal-tailoring/SKILL.md"
+      "path": "skills/proposal-tailoring/SKILL.md",
+      "example": "skills/proposal-tailoring/examples/university-residences-bid.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "punch-list-from-photos",
+      "title": "Punch list from site photos and notes",
+      "summary": "You have walked an area with a phone and a notepad and need a punch list each subcontractor can act on without phoning you to ask what you meant.",
+      "description": "Turn site walk photos, voice notes or rough snag notes into a punch list (snag list, defects list) \u2014 one item per defect, with location, trade responsible, description, priority and photo reference \u2014 ready to issue to subcontractors and track to close-out. Use when a superintendent, site manager, architect or client's representative has done a walk-round, inspection or handover check and asks for a punch list, snag list, defect list or deficiency list.",
+      "section": "Site and field operations",
+      "tags": [
+        "punch-list",
+        "quality",
+        "handover"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/punch-list-from-photos/SKILL.md",
+      "example": "skills/punch-list-from-photos/examples/apartment-floor-walk.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "render-critique-before-client",
       "title": "Render critique before it goes to the client",
       "summary": "You are about to send a visual to a client and want a hard critique first \u2014 one that finds the things an architect, a planner or a contractor would spot immediately.",
-      "description": "Render critique before it goes to the client for construction and design work, covering rendering, review, presentation. You are about to send a visual to a client and want a hard critique first \u2014 one that finds the things an architect, a planner or a contractor would spot immediately. Use when the user asks for help with render critique before it goes to the client, or is working on rendering, review, presentation in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Critique an architectural render or visualisation before it goes to a client, planner or investor \u2014 architectural, environmental and planning credibility, anything that misleads about cost or buildability \u2014 with a one-line fix for each problem and what to leave alone. Use when someone shares a render, CGI or AI image and asks \"is this ready to send?\", for a critique, review or QA of a visual, or wants to know what a client, planner or architect will pick apart.",
       "section": "Visualisation and rendering",
       "tags": [
         "rendering",
@@ -353,15 +606,18 @@
         "presentation"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/04-visualisation/03-render-critique-before-client.md",
-      "path": "skills/render-critique-before-client/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/04-visualisation-and-rendering/03-render-critique-before-client.md",
+      "path": "skills/render-critique-before-client/SKILL.md",
+      "example": "skills/render-critique-before-client/examples/office-entrance-render.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "rfi-drafting",
       "title": "RFI drafting that gets answered",
       "summary": "Something on site does not match the drawings and you need an RFI that is clear enough to be answered first time, with the schedule impact stated.",
-      "description": "RFI drafting that gets answered for construction and design work, covering rfi, documents, coordination. Something on site does not match the drawings and you need an RFI that is clear enough to be answered first time, with the schedule impact stated. Use when the user asks for help with rfi drafting that gets answered, or is working on rfi, documents, coordination in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Draft a request for information (RFI) that gets answered first time \u2014 one clear question, the drawing and spec references, what was found on site, a proposed answer to confirm, the date needed and the cost or programme impact \u2014 ready for the RFI register. Use when something on site or in the documents does not match, is missing or conflicts, and a project engineer, site manager or subcontractor needs to write an RFI, technical query (TQ) or design query to the architect or engineer.",
       "section": "Site and field operations",
       "tags": [
         "rfi",
@@ -369,15 +625,18 @@
         "coordination"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
+      "updated": "2026-12-07",
       "source": "construction-prompts/prompts/07-site-operations/02-rfi-drafting.md",
-      "path": "skills/rfi-drafting/SKILL.md"
+      "path": "skills/rfi-drafting/SKILL.md",
+      "example": "skills/rfi-drafting/examples/stair-landing-level-conflict.md",
+      "has_scripts": false,
+      "has_templates": true
     },
     {
       "name": "schedule-narrative-for-owner",
       "title": "Schedule narrative for the owner",
       "summary": "The monthly schedule update is done and needs the narrative section: what moved, why, what you are doing about it, and what you need \u2014 without excuses and without jargon.",
-      "description": "Schedule narrative for the owner for construction and design work, covering schedule, reporting, communication. The monthly schedule update is done and needs the narrative section: what moved, why, what you are doing about it, and what you need \u2014 without excuses and without jargon. Use when the user asks for help with schedule narrative for the owner, or is working on schedule, reporting, communication in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Write the narrative for a monthly schedule or programme update to an owner or client \u2014 status against baseline, what moved and why, actions and recovery, recoverable delay versus a moved completion date, and dated asks \u2014 plainly and without excuses. Use when a project manager, planner or scheduler needs a schedule narrative, programme report, monthly progress report narrative, or has to explain a slip, float erosion or delay to an owner, client or lender.",
       "section": "Scheduling and planning",
       "tags": [
         "schedule",
@@ -385,15 +644,37 @@
         "communication"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/06-scheduling/01-schedule-narrative-for-owner.md",
-      "path": "skills/schedule-narrative-for-owner/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/06-scheduling-and-planning/01-schedule-narrative-for-owner.md",
+      "path": "skills/schedule-narrative-for-owner/SKILL.md",
+      "example": "skills/schedule-narrative-for-owner/examples/school-month-seven.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "spec-to-submittal-register",
+      "title": "Specification to submittal register",
+      "summary": "You need the submittal register built from the specification, with every required submittal and the date it must go in to protect the programme.",
+      "description": "Read a construction specification (project manual, spec sections) and build the submittal register \u2014 every submittal each section requires, with type, responsible party, approval route, lead time and the date it must be submitted to protect the programme \u2014 as a CSV or spreadsheet. Use when a contractor or project engineer needs a submittal log, submittal register, submittal schedule or procurement log from the specs, or asks \"what submittals does this spec require?\".",
+      "section": "Quality, documents and closeout",
+      "tags": [
+        "submittals",
+        "specification",
+        "procurement"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/spec-to-submittal-register/SKILL.md",
+      "example": "skills/spec-to-submittal-register/examples/two-sections-register.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "specification-section-draft",
       "title": "Specification section draft",
       "summary": "You need a first draft of a specification section structure so you are editing rather than staring at an empty document \u2014 with the understanding that the technical content is yours, not the model's.",
-      "description": "Specification section draft for construction and design work, covering specification, documentation, quality. You need a first draft of a specification section structure so you are editing rather than staring at an empty document \u2014 with the understanding that the technical content is yours, not the model's. Use when the user asks for help with specification section draft, or is working on specification, documentation, quality in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Draft the outline of a construction specification section in the three-part structure (general, products, execution), with each clause and what it must decide, and mark the clauses that need the design team, a local check or coordination with other sections \u2014 without inventing products, standards or test values. Use when someone needs to write, outline or start a spec section, MasterFormat or NBS-style clause, or performance specification for an element or system.",
       "section": "Architecture and design",
       "tags": [
         "specification",
@@ -401,15 +682,75 @@
         "quality"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/03-architecture/02-specification-section-draft.md",
-      "path": "skills/specification-section-draft/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/03-architecture-and-design/02-specification-section-draft.md",
+      "path": "skills/specification-section-draft/SKILL.md",
+      "example": "skills/specification-section-draft/examples/acoustic-ceilings.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "subcontract-scope-gap-check",
+      "title": "Subcontract scope gap check and bid levelling",
+      "summary": "You have subcontractor quotes that look nothing alike and need them levelled against the scope, with gaps between packages and clarification questions.",
+      "description": "Compare subcontractor quotes, bids or tenders against the scope of work and against each other \u2014 gaps, overlaps between packages, exclusions, qualifications, provisional sums and assumptions \u2014 and produce a bid levelling table and the clarification questions to ask before buying out the package. Use when a contractor is levelling or comparing sub bids, doing buyout or procurement, writing a scope of work for a trade package, or asks \"what's missing from these quotes?\" or \"who is responsible for X between these packages?\".",
+      "section": "Contracts and commercial",
+      "tags": [
+        "procurement",
+        "scope",
+        "buyout"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/subcontract-scope-gap-check/SKILL.md",
+      "example": "skills/subcontract-scope-gap-check/examples/drylining-three-bids.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "subcontractor-prequalification",
+      "title": "Subcontractor prequalification",
+      "summary": "You need to check whether a subcontractor can handle a package before they are invited to bid or awarded the work.",
+      "description": "Prequalify a subcontractor or supplier before inviting them to bid or awarding work \u2014 financial capacity, safety record, insurance, licences, relevant experience, current workload, references and quality \u2014 with a scored assessment, the red flags and the documents still to collect. Use when a contractor is building a bid list, onboarding or vetting a subcontractor, reviewing a prequalification questionnaire (PQQ), or asks \"can this sub handle this job?\".",
+      "section": "Contracts and commercial",
+      "tags": [
+        "procurement",
+        "prequalification",
+        "risk"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/subcontractor-prequalification/SKILL.md",
+      "example": "skills/subcontractor-prequalification/examples/steel-erector-prequal.md",
+      "has_scripts": false,
+      "has_templates": false
+    },
+    {
+      "name": "submittal-review",
+      "title": "Submittal review",
+      "summary": "A submittal has arrived and you need it checked against the specification and drawings, with every deviation found and review comments ready to send.",
+      "description": "Review a construction submittal \u2014 shop drawings, product data, samples, mock-ups, test reports \u2014 against the specification section and drawings, list every deviation, missing item and coordination issue, and recommend a status (approved, approved as noted, revise and resubmit, rejected) with review comments ready to send. Use when a contractor, architect or engineer needs to check, review or comment on a submittal, shop drawing, product data sheet or material approval request.",
+      "section": "Quality, documents and closeout",
+      "tags": [
+        "submittals",
+        "specification",
+        "quality"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/submittal-review/SKILL.md",
+      "example": "skills/submittal-review/examples/fire-door-product-data.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "takeoff-review-checklist",
       "title": "Takeoff review checklist",
       "summary": "A takeoff has been produced \u2014 by a person, by software, or by one of the tools in our [open source construction tools](https://github.com/constructelligence-lab/open-source-construction-tools) list \u2014 and it needs a review that is actually systematic.",
-      "description": "Takeoff review checklist for construction and design work, covering takeoff, quantities, quality. A takeoff has been produced \u2014 by a person, by software, or by one of the tools in our [open source construction tools](https://github.com/constructelligence-lab/open-source-construction-tools) list \u2014 and it needs a review that is actually systematic. Use when the user asks for help with takeoff review checklist, or is working on takeoff, quantities, quality in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Build a trade-specific checklist for reviewing a quantity takeoff \u2014 revision control, double counts, commonly missed scope, measurement rules and arithmetic traps \u2014 with a column for the source sheet. Use when someone needs to check, QA, audit or review a takeoff, quantity survey, measurement or BOQ produced by a person or by takeoff software or AI, or asks \"what should I check in this takeoff?\".",
       "section": "Estimating and takeoff",
       "tags": [
         "takeoff",
@@ -417,15 +758,18 @@
         "quality"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/02-estimating/02-takeoff-review-checklist.md",
-      "path": "skills/takeoff-review-checklist/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/02-estimating-and-takeoff/02-takeoff-review-checklist.md",
+      "path": "skills/takeoff-review-checklist/SKILL.md",
+      "example": "skills/takeoff-review-checklist/examples/drywall-takeoff.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "toolbox-talk-from-near-miss",
       "title": "Toolbox talk from a real near miss",
       "summary": "Something nearly went wrong on this site and you want a five-minute talk that lands with the crew, rather than a generic briefing they have heard ten times.",
-      "description": "Toolbox talk from a real near miss for construction and design work, covering safety, training, briefing. Something nearly went wrong on this site and you want a five-minute talk that lands with the crew, rather than a generic briefing they have heard ten times. Use when the user asks for help with toolbox talk from a real near miss, or is working on safety, training, briefing in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Write a five-minute toolbox talk (tailgate talk, safety briefing, pre-start talk) from a real near miss or incident on site \u2014 what happened, what could have happened, two actions for the crew and a question to start a conversation \u2014 in plain spoken language without blame or names. Use when a safety manager, supervisor or foreman wants a toolbox talk, safety stand-down topic or lessons-learned briefing based on something that actually happened.",
       "section": "Safety and compliance",
       "tags": [
         "safety",
@@ -433,15 +777,18 @@
         "briefing"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/08-safety/02-toolbox-talk-from-near-miss.md",
-      "path": "skills/toolbox-talk-from-near-miss/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/08-safety-and-compliance/02-toolbox-talk-from-near-miss.md",
+      "path": "skills/toolbox-talk-from-near-miss/SKILL.md",
+      "example": "skills/toolbox-talk-from-near-miss/examples/unpinned-scaffold-board.md",
+      "has_scripts": false,
+      "has_templates": false
     },
     {
       "name": "unit-rate-sanity-check",
       "title": "Unit rate sanity check",
       "summary": "An estimate is nearly finished and you want a second pair of eyes on whether the rates and quantities hang together \u2014 before the bid goes in, not after.",
-      "description": "Unit rate sanity check for construction and design work, covering estimating, pricing, review. An estimate is nearly finished and you want a second pair of eyes on whether the rates and quantities hang together \u2014 before the bid goes in, not after. Use when the user asks for help with unit rate sanity check, or is working on estimating, pricing, review in a construction, engineering or design context. Produces a reviewable draft, never a final answer.",
+      "description": "Review an estimate or bill of quantities for internal consistency \u2014 quantity and rate mismatches, arithmetic errors, unit mix-ups, duplicated or missing items, outlier rates against similar lines \u2014 and say which figures to check before submission. Use when someone asks to sanity-check, review, audit or second-check an estimate, a priced BOQ, a cost plan or bid line items, or asks \"does this estimate look right?\". Does not provide market prices.",
       "section": "Estimating and takeoff",
       "tags": [
         "estimating",
@@ -449,9 +796,31 @@
         "review"
       ],
       "license": "CC BY 4.0",
-      "updated": "2026-09-24",
-      "source": "construction-prompts/prompts/02-estimating/01-unit-rate-sanity-check.md",
-      "path": "skills/unit-rate-sanity-check/SKILL.md"
+      "updated": "2026-12-07",
+      "source": "construction-prompts/prompts/02-estimating-and-takeoff/01-unit-rate-sanity-check.md",
+      "path": "skills/unit-rate-sanity-check/SKILL.md",
+      "example": "skills/unit-rate-sanity-check/examples/warehouse-slab-and-frame.md",
+      "has_scripts": true,
+      "has_templates": true
+    },
+    {
+      "name": "value-engineering-options",
+      "title": "Value engineering options",
+      "summary": "The estimate is over budget and you need savings options that cut cost without quietly cutting value, each with its downside and who must agree.",
+      "description": "Generate and screen value engineering (VE) options when a construction project is over budget \u2014 each option's saving source, effect on function, quality, programme, operation and maintenance cost, design and approval risk, and who must agree \u2014 and rank them so savings come from cost, not from quietly cutting value. Use when someone says the job is over budget, needs to find savings, cost reduction, cost-cutting options, value management or a VE log, or must close a gap between the estimate and the budget.",
+      "section": "Estimating and takeoff",
+      "tags": [
+        "value-engineering",
+        "cost",
+        "design"
+      ],
+      "license": "CC BY 4.0",
+      "updated": "2026-12-07",
+      "source": "original (construction-agent-skills)",
+      "path": "skills/value-engineering-options/SKILL.md",
+      "example": "skills/value-engineering-options/examples/office-over-budget.md",
+      "has_scripts": false,
+      "has_templates": false
     }
   ]
 }

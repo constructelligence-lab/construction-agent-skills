@@ -5,14 +5,15 @@
     "url": "https://constructelligence.co"
   },
   "metadata": {
-    "description": "Agent skills for construction: estimating, architecture, rendering, engineering, scheduling, site operations, safety, commercial and business development.",
-    "version": "1.0.0"
+    "description": "Agent skills for construction: preconstruction, estimating, design, rendering, engineering, scheduling, site, quality and closeout, safety, commercial and business development.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "construction",
       "source": "./",
-      "description": "28 construction skills covering the work from bid qualification to notice letters, each with inputs to collect, instructions, expected output and guardrails."
+      "description": "43 construction skills from bid go/no-go to closeout, each with plain-English inputs, steps, a worked example and guardrails; plus 12 slash commands and a skill finder.",
+      "version": "2.0.0"
     }
   ]
 }

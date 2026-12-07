@@ -1,56 +1,47 @@
 ---
 name: notice-letter-draft
-description: Notice letter draft for construction and design work, covering notices, claims, correspondence. An event has occurred and the contract requires written notice. Use when the user asks for help with notice letter draft, or is working on notices, claims, correspondence in a construction, engineering or design context. Produces a reviewable draft, never a final answer.
+description: Draft a contractual notice — of delay, extension of time, compensation event, change, claim, early warning or a reservation of rights — under a named clause, setting out the facts chronologically, the effect so far and what is reserved, in neutral language, with unsupported statements flagged. Use when a contractor or subcontractor needs to give notice under a construction contract (JCT, NEC, FIDIC, AIA, ConsensusDocs or bespoke), is worried about a time bar, or asks for a notice letter, delay notice or claim notification.
 license: CC BY 4.0
 section: Contracts and commercial
 tags: notices, claims, correspondence
-updated: 2026-09-24
-source: construction-prompts/prompts/09-commercial/02-notice-letter-draft.md
+updated: 2026-12-07
+source: construction-prompts/prompts/09-contracts-and-commercial/02-notice-letter-draft.md
 ---
 
 # Notice letter draft
 
-An event has occurred and the contract requires written notice. The draft has to be factual,
-timely and unemotional, and it must not hand the other side an argument.
+An event has occurred and the contract requires written notice under a specific clause, within a time
+limit. Getting it out on time, under the right clause, with only the facts you can prove, protects the
+entitlement while the detail is worked out.
 
 ## Inputs to collect
 
-Ask the user for any of these you do not already have. Never invent project facts, dates,
-costs or clause references to fill a gap.
+Ask for anything below that the user has not already given, in one message, and work with partial
+answers where you can. Never invent a clause, a date or a cost.
 
-- `{{attachments}}`
-- `{{awareness_date}}`
-- `{{claim_position}}`
-- `{{effect_so_far}}`
-- `{{event_description}}`
-- `{{notice_clause}}`
-- `{{project_name}}`
-- `{{time_limit}}`
+- **Project and contract** — The project and the contract form.
+- **Notice clause** — Which clause requires the notice, and its wording if the user has it.
+- **Time limit and form** — How long there is, and what form and delivery method the contract requires.
+- **The event** — What happened, with dates.
+- **Awareness date** — When the user first knew, or should have known.
+- **Effect so far** — Cost and programme effect known so far.
+- **What is reserved or claimed** — Time, money, or both.
+- **Attachments** — Records that support the notice.
 
 ## Instructions
 
-```text
-You are a contracts manager drafting a notice under our contract for {{project_name}}.
-
-Clause requiring notice: {{notice_clause}}
-Time limit: {{time_limit}}
-Event: {{event_description}}
-When we became aware: {{awareness_date}}
-Effect so far: {{effect_so_far}}
-What we are reserving or claiming: {{claim_position}}
-Attachments: {{attachments}}
-
-Draft the notice. Requirements:
-- state that it is a notice under the specific clause
-- set out the facts chronologically, with dates, and only facts we can evidence
-- state the effect on cost and programme so far, and that we will update it
-- state what we are reserving
-- close with what we are asking the recipient to do
-- keep it under 400 words, neutral in tone, no accusations, no adjectives about fairness
-
-Flag in a separate comment any statement in my brief that I have not given you evidence
-for, so I can check it before sending.
-```
+1. Check the time limit first. If the awareness date and the time limit mean the notice is due within
+   days, or is already late, say so at the top before drafting.
+2. Draft the notice:
+   - state that it is a notice under the specific clause;
+   - set out the facts in date order, using only facts the user can evidence;
+   - state the effect on cost and programme so far, and that it will be updated;
+   - state what is reserved;
+   - close with what the recipient is asked to do.
+3. Keep it under 400 words, neutral, with no accusations and no adjectives about fairness. Do not argue
+   the case: a notice preserves the position.
+4. List separately every statement in the brief that has no evidence yet, so the user can check it.
+5. Remind the user of the delivery method the contract requires, and to keep proof of delivery.
 
 ## What good output looks like
 
@@ -63,6 +54,10 @@ for, so I can check it before sending.
 - "Produce the covering email and the subject line for our file reference."
 - "Draft the diary note recording that this notice was issued, and how it was delivered."
 - "What must be included in the update notice, and when is it due?"
+
+## Worked example
+
+[examples/late-access-to-level-3.md](examples/late-access-to-level-3.md) — a delay notice for late access.
 
 ## Guardrails
 

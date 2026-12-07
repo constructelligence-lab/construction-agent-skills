@@ -1,0 +1,90 @@
+{"query": "We got an ITT for a 6M school, should we bid it or pass?", "expected": "bid-go-no-go"}
+{"query": "help me decide go/no-go on this tender, bid due in 3 weeks", "expected": "bid-go-no-go"}
+{"query": "review these drawings for buildability problems before we price", "expected": "constructability-risk-review"}
+{"query": "what will go wrong building this timber frame on a podium? constructability review", "expected": "constructability-risk-review"}
+{"query": "what's the fastest way to sequence a clinic extension that stays open?", "expected": "programme-and-sequencing-options"}
+{"query": "give me phasing options for this build before I do the CPM", "expected": "programme-and-sequencing-options"}
+{"query": "can you sanity check my estimate before Friday, the rates feel off", "expected": "unit-rate-sanity-check"}
+{"query": "audit this priced BOQ for arithmetic and unit errors", "expected": "unit-rate-sanity-check"}
+{"query": "the junior did the drywall takeoff, what should I check?", "expected": "takeoff-review-checklist"}
+{"query": "QA checklist for a quantity takeoff from our AI takeoff tool", "expected": "takeoff-review-checklist"}
+{"query": "write up the justification for this change order to the client's QS", "expected": "change-order-pricing-narrative"}
+{"query": "need the narrative for a priced variation, numbers are agreed", "expected": "change-order-pricing-narrative"}
+{"query": "what if our curtain wall crews are 15% slower than the estimate assumes?", "expected": "productivity-assumption-stress-test"}
+{"query": "labour productivity sensitivity on this estimate", "expected": "productivity-assumption-stress-test"}
+{"query": "tender is 8% over budget, find me VE options", "expected": "value-engineering-options"}
+{"query": "we need cost savings on this office without cutting quality", "expected": "value-engineering-options"}
+{"query": "turn my client meeting notes into a design brief", "expected": "design-brief-from-conversation"}
+{"query": "write up the brief from this call transcript with the library trust", "expected": "design-brief-from-conversation"}
+{"query": "outline a spec section for acoustic ceilings", "expected": "specification-section-draft"}
+{"query": "start a MasterFormat specification section for timber fire doors", "expected": "specification-section-draft"}
+{"query": "what building code and accessibility issues should we check on this mixed-use scheme?", "expected": "code-and-accessibility-checklist"}
+{"query": "ADA and fire code review checklist for our design", "expected": "code-and-accessibility-checklist"}
+{"query": "agenda for tomorrow's design coordination meeting", "expected": "design-review-agenda"}
+{"query": "how should I run the stage design review with the consultants?", "expected": "design-review-agenda"}
+{"query": "midjourney prompt for a photoreal exterior of our apartment block", "expected": "photorealistic-exterior-render"}
+{"query": "make an architectural visualisation prompt for the fa\u00e7ade", "expected": "photorealistic-exterior-render"}
+{"query": "the hotel room AI image is close but the ceiling looks too high, fix it", "expected": "interior-render-iteration"}
+{"query": "tweak this interior render without regenerating", "expected": "interior-render-iteration"}
+{"query": "is this render ready to send to the investors? critique it", "expected": "render-critique-before-client"}
+{"query": "what will the planner pick apart in this CGI?", "expected": "render-critique-before-client"}
+{"query": "does the load path work if we remove two columns at ground floor?", "expected": "load-path-sanity-check"}
+{"query": "structural questions about transfers and lateral stability for the engineer", "expected": "load-path-sanity-check"}
+{"query": "Navisworks clash report has 400 clashes, help me triage", "expected": "mep-coordination-clash-triage"}
+{"query": "which services should move in these MEP clashes?", "expected": "mep-coordination-clash-triage"}
+{"query": "write the schedule narrative for the owner's monthly report", "expected": "schedule-narrative-for-owner"}
+{"query": "explain to the client why we slipped two weeks this month", "expected": "schedule-narrative-for-owner"}
+{"query": "build my three-week lookahead and find the constraints", "expected": "lookahead-constraint-sweep"}
+{"query": "what will stop work in the next three weeks on site?", "expected": "lookahead-constraint-sweep"}
+{"query": "prepare the time impact analysis narrative for our extension of time", "expected": "delay-time-impact-narrative"}
+{"query": "EOT submission for the late RFI delay", "expected": "delay-time-impact-narrative"}
+{"query": "write today's daily report from my voice notes", "expected": "daily-report-from-notes"}
+{"query": "turn these site notes into the site diary", "expected": "daily-report-from-notes"}
+{"query": "the slab level doesn't match the drawings, draft an RFI", "expected": "rfi-drafting"}
+{"query": "write a technical query to the architect about the stair landing", "expected": "rfi-drafting"}
+{"query": "write up minutes from this Teams transcript of the progress meeting", "expected": "meeting-minutes-and-action-log"}
+{"query": "action log from the OAC meeting notes", "expected": "meeting-minutes-and-action-log"}
+{"query": "make a snag list from my walk-round photos", "expected": "punch-list-from-photos"}
+{"query": "punch list for level 4 from these notes before handover", "expected": "punch-list-from-photos"}
+{"query": "review this shop drawing submittal against the spec", "expected": "submittal-review"}
+{"query": "check the fire door product data submittal for deviations", "expected": "submittal-review"}
+{"query": "build a submittal log from the project manual", "expected": "spec-to-submittal-register"}
+{"query": "what submittals does this specification require and when?", "expected": "spec-to-submittal-register"}
+{"query": "what changed in this drawing issue? check against the register", "expected": "drawing-revision-check"}
+{"query": "are we building from the latest drawings? check the revisions", "expected": "drawing-revision-check"}
+{"query": "write an ITP for the slab pours", "expected": "inspection-and-test-plan"}
+{"query": "QA/QC hold point schedule for waterproofing", "expected": "inspection-and-test-plan"}
+{"query": "what do we need to hand over at practical completion?", "expected": "closeout-and-om-checklist"}
+{"query": "closeout checklist for O&M manuals, as-builts and warranties", "expected": "closeout-and-om-checklist"}
+{"query": "JSA for replacing a rooftop unit with a crane", "expected": "jsha-from-task-description"}
+{"query": "job hazard analysis for working in a trench", "expected": "jsha-from-task-description"}
+{"query": "toolbox talk about the scaffold board near miss yesterday", "expected": "toolbox-talk-from-near-miss"}
+{"query": "write a safety briefing from this incident for the crew", "expected": "toolbox-talk-from-near-miss"}
+{"query": "the main contractor wants a method statement for installing precast stairs", "expected": "method-statement-draft"}
+{"query": "write the RAMS method statement for the demolition", "expected": "method-statement-draft"}
+{"query": "what's risky in this subcontract before I send it to the lawyer?", "expected": "contract-risk-review"}
+{"query": "review the schedule of amendments in this contract", "expected": "contract-risk-review"}
+{"query": "we need to give notice of delay under clause 2.17", "expected": "notice-letter-draft"}
+{"query": "draft a notice letter reserving our rights to time and money", "expected": "notice-letter-draft"}
+{"query": "check the drylining sub's pay application before we certify", "expected": "pay-application-check"}
+{"query": "review our AIA G702 pay app before it goes to the owner", "expected": "pay-application-check"}
+{"query": "level these three drylining bids against the scope", "expected": "subcontract-scope-gap-check"}
+{"query": "what's missing from these subcontractor quotes?", "expected": "subcontract-scope-gap-check"}
+{"query": "can this steel erector handle a 2.4M package? prequalify them", "expected": "subcontractor-prequalification"}
+{"query": "vet this subcontractor's PQQ answers", "expected": "subcontractor-prequalification"}
+{"query": "month-end cost report, forecast the cost to complete", "expected": "cost-to-complete-forecast"}
+{"query": "why did the margin move this month? update the estimate at completion", "expected": "cost-to-complete-forecast"}
+{"query": "write a case study of our hospital refurb for the website", "expected": "case-study-from-facts"}
+{"query": "project profile for our prequalification pack", "expected": "case-study-from-facts"}
+{"query": "tailor our standard proposal to this university's evaluation criteria", "expected": "proposal-tailoring"}
+{"query": "rewrite the tender quality submission around what the client cares about", "expected": "proposal-tailoring"}
+{"query": "pull a door schedule out of this IFC file", "expected": "ifc-data-extraction-script"}
+{"query": "extract quantities from the Revit IFC export into Excel", "expected": "ifc-data-extraction-script"}
+{"query": "analyse our job cost export in pandas, budget vs actual by cost code", "expected": "job-cost-analysis-in-python"}
+{"query": "script a monthly variance report from the Sage job cost report", "expected": "job-cost-analysis-in-python"}
+{"query": "what construction skills do you have?", "expected": "construction-skill-finder"}
+{"query": "which skill should I use for my construction project?", "expected": "construction-skill-finder"}
+{"query": "write me a poem about autumn", "expected": null}
+{"query": "fix this React useEffect bug", "expected": null}
+{"query": "what's a good recipe for lasagne?", "expected": null}
+{"query": "summarise this research paper on protein folding", "expected": null}

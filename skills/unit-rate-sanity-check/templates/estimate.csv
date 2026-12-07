@@ -1,0 +1,15 @@
+code,description,quantity,unit,rate,total
+03 30 00,Ground bearing slab 200mm C32/40 incl. pour and finish,4200,m2,68.50,287700
+03 30 00,Slab thickening at column bases,64,m3,240,15360
+03 30 00,Mesh reinforcement A393 to slab,4200,sq m,9.80,41160
+03 30 00,Power float finish to slab,4200,m2,4.20,17640
+03 30 00,Joint sealing to sawn joints,1850,m,6.75,12487.50
+03 30 00,Edge formwork to slab perimeter,310,m,48,1488
+05 12 00,Structural steel frame supply and erect,182,t,2950,536900
+05 12 00,Holding down bolts and grouting,96,nr,145,13920
+05 12 00,Structural steel frame supply and erect,182,t,2950,536900
+05 12 00,Intumescent paint to columns,0,m2,22,0
+07 41 00,Roof cladding composite panel 100mm,4350,m2,58,252300
+07 42 00,Wall cladding composite panel 80mm,2100,m2,54,113400
+08 33 00,Sectional overhead doors 4x5m,8,ea,6800,54400
+01 50 00,Preliminaries and site establishment,1,LS,185000,185000
