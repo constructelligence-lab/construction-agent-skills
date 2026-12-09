@@ -1,0 +1,4 @@
+skills/
+commands/
+node_modules/
+*.tgz

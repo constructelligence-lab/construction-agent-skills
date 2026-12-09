@@ -1,0 +1,25 @@
+name: publish npm package
+
+# Publishes @constructelligence/skills when a tag npm-v* is pushed (for example npm-v2.0.0). Needs the repository secret
+# NPM_TOKEN. The package version in npm/package.json must match the tag. prepack copies skills/ and commands/ into the package.
+on:
+  push:
+    tags: ["npm-v*"]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions: { contents: read, id-token: write }
+    defaults: { run: { working-directory: npm } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, registry-url: "https://registry.npmjs.org" }
+      - run: npm test
+      - name: The tag matches the package version
+        if: startsWith(github.ref, 'refs/tags/npm-v')
+        run: test "npm-v$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME}"
+      - run: npm publish --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

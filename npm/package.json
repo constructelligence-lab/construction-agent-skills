@@ -1,0 +1,53 @@
+{
+  "name": "@constructelligence/skills",
+  "version": "2.0.0",
+  "description": "Install 46 construction agent skills (RFIs, submittals, pay apps, delay, safety, estimating) for Claude Code, Codex, Cursor and other agents: npx @constructelligence/skills install claude",
+  "license": "(CC-BY-4.0 AND MIT)",
+  "bin": {
+    "construction-skills": "bin/construction-skills.js"
+  },
+  "main": "lib/install.js",
+  "files": [
+    "bin",
+    "lib",
+    "skills",
+    "commands",
+    "README.md",
+    "LICENSE",
+    "LICENSE-MIT"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "construction",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "skills",
+    "skill-md",
+    "aec",
+    "estimating",
+    "rfi",
+    "ai-agents",
+    "mcp"
+  ],
+  "homepage": "https://constructelligence-lab.github.io/construction-agent-skills/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/constructelligence-lab/construction-agent-skills.git",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://github.com/constructelligence-lab/construction-agent-skills/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "prepare-package": "node scripts/prepare.js",
+    "prepack": "node scripts/prepare.js",
+    "test": "node scripts/prepare.js && node --test test/install.test.mjs"
+  }
+}

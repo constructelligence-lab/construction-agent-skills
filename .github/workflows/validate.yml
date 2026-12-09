@@ -26,6 +26,11 @@ jobs:
           python3 skills/pay-application-check/scripts/check_pay_app.py skills/pay-application-check/templates/pay-app.csv --retention 5 > /dev/null
           sed -n '/^```csv/,/^```$/p' skills/bid-go-no-go/templates/scorecard.md | sed '1d;$d' > /tmp/scorecard.csv
           python3 skills/bid-go-no-go/scripts/score.py /tmp/scorecard.csv > /dev/null
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: The npm installer matches the shell installer
+        run: npm test --prefix npm
       - name: Installer and zips build
         run: |
           bash -n scripts/install.sh

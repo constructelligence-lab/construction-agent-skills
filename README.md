@@ -30,6 +30,12 @@ a worked example, and the ones that involve arithmetic come with a script that c
 **Any agent, one line** (Claude Code, Codex, or an `AGENTS.md` index for Cursor, Gemini CLI and Copilot):
 
 ```bash
+npx @constructelligence/skills install claude      # or: claude-project | codex | agents-md | dir PATH
+```
+
+or, without Node:
+
+```bash
 curl -fsSL https://raw.githubusercontent.com/constructelligence-lab/construction-agent-skills/main/scripts/install.sh | bash -s -- claude
 #                                                                                         or: codex | claude-project | agents-md | dir PATH
 ```

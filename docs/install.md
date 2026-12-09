@@ -12,7 +12,14 @@ Pick your tool.
 /plugin install construction@construction-skills
 ```
 
-**As plain skills**, for every project or one project:
+**As plain skills**, for every project or one project, with `npx` (see [@constructelligence/skills](../npm)):
+
+```bash
+npx @constructelligence/skills install claude
+npx @constructelligence/skills install claude-project
+```
+
+or with the shell script:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/constructelligence-lab/construction-agent-skills/main/scripts/install.sh | bash -s -- claude
